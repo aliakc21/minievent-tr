@@ -1,8 +1,1422 @@
-<!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex"><title>Mini Beauty · Mini Event</title>
-<link rel="canonical" href="https://minibeauty.com.tr/">
-<meta http-equiv="refresh" content="0; url=https://minibeauty.com.tr/">
-<script>location.replace('https://minibeauty.com.tr' + location.pathname.replace(/^\/(index\.html)?$/, '/') + location.search + location.hash);</script>
-<style>body{background:#FAF8FC;color:#3A2A4A;font-family:Arial,sans-serif;text-align:center;padding-top:40vh;margin:0}a{color:#7E5FA8}</style>
-</head><body><a href="https://minibeauty.com.tr/">minibeauty.com.tr</a></body></html>
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini Event — İncek'te Bahçeli Etkinlik Mekânı | Ankara</title>
+<meta name="description" content="Mini Event, İncek'te bahçeli bir etkinlik mekânı. Kapalı salonu ve bahçesiyle tek gruba özel kiralanır. Çocuk doğum günü, söz, nişan, kına, baby shower ve aile davetleri için. WhatsApp: 0530 220 32 57">
+<meta name="theme-color" content="#7E5FA8">
+<link rel="canonical" href="https://minibeauty.com.tr/mini-event/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="Mini Event">
+<meta property="og:url" content="https://minibeauty.com.tr/mini-event/">
+<meta property="og:title" content="Mini Event — İncek'te Bahçeli Etkinlik Mekânı | Ankara">
+<meta property="og:description" content="Mini Event, İncek'te bahçeli bir etkinlik mekânı. Kapalı salonu ve bahçesiyle tek gruba özel kiralanır. Çocuk doğum günü, söz, nişan, kına, baby shower ve aile davetleri için. WhatsApp: 0530 220 32 57">
+<meta property="og:image" content="https://minibeauty.com.tr/mini-event/assets/foto/foto_5.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="768">
+<meta property="og:image:alt" content="Mini Event salonu">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&amp;family=Dancing+Script:wght@700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EventVenue",
+  "name": "Mini Event",
+  "url": "https://minibeauty.com.tr/mini-event/",
+  "telephone": "+905302203257",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kızılcaşar Mah. 2737. Sk. No:19/B",
+    "addressLocality": "Gölbaşı",
+    "addressRegion": "Ankara",
+    "postalCode": "06830",
+    "addressCountry": "TR"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "09:00",
+    "closes": "22:00"
+  }],
+  "sameAs": ["https://instagram.com/minieventcom"]
+}
+</script>
+<style>
+/* =========================================================
+   Mini Event bölüm sayfası
+   Giriş sayfasıyla (giris_B) aynı dil: lila + gümüş, parlak baloncuklar.
+   Eski TV tarayıcılarıyla uyumlu yazıldı (Chromium 47+):
+   değişken yok, gap yok, inset yok, JS gerekmez.
+   ========================================================= */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  background:#FAF8FC;
+  color:#3A2A4A;
+  font-family:'Nunito','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img,svg{display:block}
+h1,h2,h3,p,ul,li,address{margin:0;padding:0}
+ul{list-style:none}
+address{font-style:normal}
+a{color:#5E4387}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.nw{white-space:nowrap}
+.wrap{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* ---------- Dekor: baloncuklar ve ışıltılar ---------- */
+.deco{
+  position:absolute;
+  top:0;right:0;bottom:0;left:0;
+  overflow:hidden;
+  pointer-events:none;
+  -webkit-animation:fade 1.4s ease-out both;
+  animation:fade 1.4s ease-out both;
+}
+.bub{position:absolute;display:block;border-radius:50%}
+/* parlak lila */
+.bl{
+  background-color:#C3A7E0;
+  background-image:
+    radial-gradient(circle at 33% 27%, rgba(255,255,255,.95) 0, rgba(255,255,255,.5) 10%, rgba(255,255,255,0) 26%),
+    radial-gradient(circle at 70% 80%, rgba(255,255,255,.42) 0, rgba(255,255,255,0) 20%),
+    radial-gradient(circle at 45% 40%, #E4D6F3 0, #C6ABE3 45%, #9479C0 100%);
+  box-shadow:0 14px 28px rgba(126,95,168,.18);
+}
+/* gümüş */
+.bg{
+  background-color:#D6D9DF;
+  background-image:
+    radial-gradient(circle at 33% 27%, rgba(255,255,255,1) 0, rgba(255,255,255,.55) 11%, rgba(255,255,255,0) 28%),
+    radial-gradient(circle at 70% 80%, rgba(255,255,255,.5) 0, rgba(255,255,255,0) 20%),
+    radial-gradient(circle at 45% 40%, #F7F8FA 0, #D9DCE2 48%, #A7ACB7 100%);
+  box-shadow:0 12px 26px rgba(58,42,74,.12);
+}
+/* sabun köpüğü */
+.bsl{
+  background-color:rgba(255,255,255,.14);
+  background-image:
+    radial-gradient(circle at 32% 26%, rgba(255,255,255,.95) 0, rgba(255,255,255,0) 20%),
+    radial-gradient(closest-side, rgba(255,255,255,0) 62%, rgba(166,139,203,.42) 90%, rgba(255,255,255,.85) 100%);
+}
+.f1{-webkit-animation:floatA 9s ease-in-out infinite alternate;animation:floatA 9s ease-in-out infinite alternate}
+.f2{-webkit-animation:floatB 11s ease-in-out -4s infinite alternate;animation:floatB 11s ease-in-out -4s infinite alternate}
+.f3{-webkit-animation:floatC 13s ease-in-out -7s infinite alternate;animation:floatC 13s ease-in-out -7s infinite alternate}
+.tw{-webkit-animation:tw 4.8s ease-in-out infinite;animation:tw 4.8s ease-in-out infinite}
+.spk{position:absolute;-webkit-animation:tw 4.8s ease-in-out infinite;animation:tw 4.8s ease-in-out infinite}
+.d2{-webkit-animation-delay:-1.6s;animation-delay:-1.6s}
+.d3{-webkit-animation-delay:-3.2s;animation-delay:-3.2s}
+.lil{fill:#A68BCB}
+.sil{fill:#B5B9C3}
+
+/* ---------- Dalgalı bölüm geçişleri ---------- */
+.wv{position:absolute;left:0;top:-27px;width:100%;height:28px}
+.wave-b{position:absolute;left:0;bottom:-1px;width:100%;height:28px}
+
+/* ---------- Butonlar ---------- */
+.btn{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  -webkit-box-pack:center;
+  -webkit-justify-content:center;
+  justify-content:center;
+  width:100%;
+  max-width:340px;
+  min-height:54px;
+  margin:12px auto 0;
+  padding:13px 24px 11px;
+  border:2px solid transparent;
+  border-radius:999px;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:18px;
+  line-height:1.2;
+  text-decoration:none;
+  white-space:nowrap;
+  -webkit-transition:-webkit-transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+  transition:transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.btn .bi{width:22px;height:22px;margin:-2px 10px 0 0;-webkit-box-flex:0;-webkit-flex:none;flex:none}
+.btn-p{
+  color:#FFFFFF;
+  background-color:#6E4F9A;
+  background-image:linear-gradient(135deg, #7E5FA8 0%, #5E4387 100%);
+  box-shadow:0 10px 24px rgba(94,67,135,.28);
+}
+.btn-s{
+  color:#3A2A4A;
+  background:#FFFFFF;
+  border-color:#D3C2E0;
+  box-shadow:0 6px 16px rgba(58,42,74,.08);
+}
+.btn-p:hover{-webkit-transform:translateY(-2px);transform:translateY(-2px);box-shadow:0 14px 30px rgba(94,67,135,.36)}
+.btn-s:hover{-webkit-transform:translateY(-2px);transform:translateY(-2px);border-color:#7E5FA8}
+
+.btn-sm{
+  display:-webkit-inline-box;
+  display:-webkit-inline-flex;
+  display:inline-flex;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  min-height:44px;
+  margin-top:10px;
+  padding:9px 18px 7px;
+  border:2px solid #D3C2E0;
+  border-radius:999px;
+  background:#F5EFFA;
+  color:#3A2A4A;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:16px;
+  line-height:1.2;
+  text-decoration:none;
+  -webkit-transition:border-color .3s ease, background-color .3s ease;
+  transition:border-color .3s ease, background-color .3s ease;
+}
+.btn-sm:hover{border-color:#7E5FA8;background-color:#FFFFFF}
+.btn-sm .arr{display:inline-block;margin-left:8px}
+
+/* ---------- Klavye odağı ---------- */
+/* eski tarayıcı: her odakta görünür */
+a:focus{outline:3px solid #3A2A4A;outline-offset:3px}
+.btn:focus,.btn-sm:focus,.fab:focus{outline:3px solid transparent;box-shadow:0 0 0 3px #FFFFFF, 0 0 0 6px #3A2A4A}
+/* yeni tarayıcı: fare tıklamasında halka gizlenir */
+a:focus:not(:focus-visible){outline:0}
+.btn-p:focus:not(:focus-visible){box-shadow:0 10px 24px rgba(94,67,135,.28)}
+.btn-s:focus:not(:focus-visible){box-shadow:0 6px 16px rgba(58,42,74,.08)}
+.btn-sm:focus:not(:focus-visible){box-shadow:none}
+.fab:focus:not(:focus-visible){box-shadow:0 10px 24px rgba(94,67,135,.38)}
+a:focus-visible{outline:3px solid #3A2A4A;outline-offset:3px}
+.btn:focus-visible,.btn-sm:focus-visible,.fab:focus-visible{outline:3px solid transparent;box-shadow:0 0 0 3px #FFFFFF, 0 0 0 6px #3A2A4A}
+
+/* =========================================================
+   1. HERO
+   ========================================================= */
+.hero{
+  position:relative;
+  overflow:hidden;
+  padding:36px 0 76px;
+  text-align:center;
+  color:#3A2A4A;
+  background-color:#FAF8FC;
+  background-image:
+    radial-gradient(circle at 86% 14%, rgba(211,194,224,.65) 0, rgba(211,194,224,0) 44%),
+    radial-gradient(circle at 12% 90%, rgba(200,203,210,.45) 0, rgba(200,203,210,0) 40%),
+    radial-gradient(circle at 4% 8%, rgba(126,95,168,.12) 0, rgba(126,95,168,0) 30%),
+    linear-gradient(200deg, #FFFFFF 0%, #F6F2FA 50%, #EEE8F4 100%);
+}
+.hero-c{
+  -webkit-animation:rise 1s cubic-bezier(.2,.7,.2,1) both;
+  animation:rise 1s cubic-bezier(.2,.7,.2,1) both;
+}
+.logo-wrap{position:relative;z-index:0;display:inline-block;vertical-align:top}
+.logo-wrap img{position:relative;width:200px;height:auto;margin:0 auto}
+.logo-wrap:before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  left:50%;
+  top:50%;
+  width:130%;
+  padding-top:130%;
+  margin-left:-65%;
+  margin-top:-65%;
+  border-radius:50%;
+  pointer-events:none;
+  background-image:radial-gradient(closest-side, rgba(255,255,255,.95) 0, rgba(255,255,255,.66) 52%, rgba(211,194,224,.24) 86%, rgba(211,194,224,0) 100%);
+}
+/* yazılar logo parıltısının üstünde kalsın */
+.h1,.lead,.btns{position:relative;z-index:1}
+.h1{
+  max-width:14em;
+  margin:14px auto 0;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:32px;
+  line-height:1.15;
+  color:#3A2A4A;
+}
+.scr{
+  font-family:'Dancing Script','Brush Script MT',cursive;
+  font-weight:700;
+  font-size:1.16em;
+  line-height:1;
+  color:#7E5FA8;
+}
+.lead{
+  max-width:30em;
+  margin:12px auto 0;
+  font-weight:600;
+  font-size:17px;
+  line-height:1.5;
+  color:#4B3B5E;
+}
+.btns{margin-top:22px}
+
+/* hero baloncukları — mobil yerleşim */
+.hb1{width:70px;height:70px;right:-18px;top:22px}
+.hb2{width:32px;height:32px;left:14px;top:34px}
+.hb3{width:40px;height:40px;left:-24px;top:40%}
+.hb4{width:22px;height:22px;right:14px;top:46%}
+.hb5,.hb6,.hb7,.hs3,.hs4{display:none}
+.hs1{width:16px;height:16px;right:24%;top:18px}
+.hs2{width:14px;height:14px;left:9%;top:64%}
+
+/* =========================================================
+   Bölümler
+   ========================================================= */
+.sec{position:relative;padding:44px 0 60px}
+.st{
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:30px;
+  line-height:1.2;
+  text-align:center;
+  color:#3A2A4A;
+}
+.st-s{display:inline-block;width:16px;height:16px;margin:0 10px;vertical-align:4px}
+
+/* parlak ikon baloncuğu */
+.ic{
+  display:block;
+  border-radius:50%;
+  color:#5E4387;
+  background-color:#EDE4F6;
+  background-image:
+    radial-gradient(circle at 32% 26%, rgba(255,255,255,.95) 0, rgba(255,255,255,.45) 14%, rgba(255,255,255,0) 32%),
+    radial-gradient(circle at 50% 45%, #F7F2FC 0, #E7DBF3 55%, #CDB9E3 100%);
+  box-shadow:inset 0 -3px 6px rgba(126,95,168,.12), 0 6px 14px rgba(126,95,168,.16);
+}
+.ic-s{
+  background-color:#E6E8EC;
+  background-image:
+    radial-gradient(circle at 32% 26%, rgba(255,255,255,1) 0, rgba(255,255,255,.55) 14%, rgba(255,255,255,0) 32%),
+    radial-gradient(circle at 50% 45%, #FBFBFC 0, #E7E9ED 55%, #C8CBD2 100%);
+  box-shadow:inset 0 -3px 6px rgba(58,42,74,.08), 0 6px 14px rgba(58,42,74,.12);
+}
+.ic svg{width:100%;height:100%}
+
+/* ---------- 2. Etkinlikler ---------- */
+.sec-ev{background:#FFFFFF}
+.evs{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  margin:24px -6px 0;
+}
+.ev{
+  width:46%;
+  width:calc(50% - 12px);
+  margin:6px;
+  padding:18px 6px 16px;
+  text-align:center;
+  background:#FFFFFF;
+  border:1px solid #E9E1F1;
+  border-radius:22px;
+  box-shadow:0 8px 20px rgba(58,42,74,.06);
+  -webkit-transition:-webkit-transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+  transition:transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+}
+.ev:hover{-webkit-transform:translateY(-3px);transform:translateY(-3px);border-color:#D3C2E0;box-shadow:0 12px 26px rgba(126,95,168,.14)}
+.ev .ic{width:62px;height:62px;padding:14px;margin:0 auto 10px}
+.ev-t{
+  display:block;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:700;
+  font-size:16px;
+  line-height:1.25;
+  color:#3A2A4A;
+}
+
+/* ---------- 3. Mekân ---------- */
+.sec-mk{
+  background-color:#F3EEF8;
+  background-image:
+    radial-gradient(circle 240px at 97% 62%, rgba(211,194,224,.6) 0, rgba(211,194,224,0) 100%),
+    radial-gradient(circle 220px at 3% 92%, rgba(200,203,210,.5) 0, rgba(200,203,210,0) 100%);
+}
+.fts{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  margin:24px -6px 0;
+}
+.ft{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  width:96%;
+  width:calc(100% - 12px);
+  margin:6px;
+  padding:14px 18px;
+  background:#FFFFFF;
+  border:1px solid #E6DCEF;
+  border-radius:24px;
+  box-shadow:0 10px 24px rgba(58,42,74,.07);
+}
+.ft .ic{-webkit-box-flex:0;-webkit-flex:none;flex:none;width:64px;height:64px;padding:15px;margin:0 16px 0 0}
+.ft-t{
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:21px;
+  line-height:1.2;
+  color:#3A2A4A;
+}
+.extra{max-width:760px;margin:26px auto 0;text-align:center}
+.xt{
+  display:inline-block;
+  padding:14px 22px;
+  background:#FFFFFF;
+  border:2px dashed #D3C2E0;
+  border-radius:22px;
+  font-weight:700;
+  font-size:17px;
+  line-height:1.5;
+  color:#3A2A4A;
+}
+.xt svg{display:inline-block;width:16px;height:16px;margin:0 8px 0 0;vertical-align:-1px}
+.fam{
+  margin-top:18px;
+  font-family:'Dancing Script','Brush Script MT',cursive;
+  font-weight:700;
+  font-size:28px;
+  line-height:1.25;
+  color:#6A4C94;
+}
+.fam svg{display:inline-block;width:22px;height:22px;margin:0 8px 0 0;vertical-align:-2px;fill:#C6ABE3}
+
+/* ---------- 4. Fotoğraflar ---------- */
+.sec-ph{background:#FFFFFF}
+.wrap-w{max-width:1280px}
+/* galeri (mobil): açık lila panel üstünde çerçeveli kartlar, alt alta, hepsi 3:2 */
+.gal{
+  position:relative;
+  margin:36px 0 0;
+  padding:34px 10px 38px;
+  border:1px solid #E6D9F3;
+  border-radius:28px;
+  background-color:#F3EDF9;
+  background-image:
+    radial-gradient(circle, rgba(166,139,203,.26) 0, rgba(166,139,203,.26) 1.2px, rgba(166,139,203,0) 1.9px),
+    radial-gradient(ellipse at 50% 0, rgba(255,255,255,.85) 0, rgba(255,255,255,0) 62%),
+    linear-gradient(165deg, #F7F2FB 0%, #EEE6F6 100%);
+  background-size:22px 22px, 100% 100%, 100% 100%;
+  background-position:11px 11px, 0 0, 0 0;
+}
+.gal-in{position:relative;z-index:1;max-width:610px;margin:0 auto}
+.gal-in:after{content:"";display:table;clear:both}
+.gt{position:relative;float:left;width:100%;margin:0;padding:7px 0}
+.cd{
+  position:relative;
+  padding:9px;
+  border:1px solid #DCCBEE;
+  border-radius:22px;
+  background:#FFFFFF;
+  box-shadow:0 14px 28px rgba(106,76,148,.14), 0 2px 6px rgba(106,76,148,.07);
+}
+/* paspartu içindeki ince lila çizgi */
+.cd:after{
+  content:"";
+  position:absolute;
+  top:4px;right:4px;bottom:4px;left:4px;
+  border:1px solid #CDB6E8;
+  border-radius:18px;
+  pointer-events:none;
+}
+.ph{
+  position:relative;
+  height:0;
+  padding-top:66.6667%;
+  overflow:hidden;
+  border-radius:14px;
+  background:#EEE8F4;
+}
+.ph img{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  -webkit-transition:-webkit-transform .6s cubic-bezier(.22,.61,.36,1);
+  transition:transform .6s cubic-bezier(.22,.61,.36,1);
+}
+.gt:hover .ph img{-webkit-transform:scale(1.04);transform:scale(1.04)}
+/* etiket: fotoğrafın altında, paspartunun üstünde (fotoğrafın içine girmez) */
+.tag{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  -webkit-box-pack:center;
+  -webkit-justify-content:center;
+  justify-content:center;
+  padding:9px 6px 3px;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:700;
+  font-size:15px;
+  line-height:1.2;
+  color:#6A4C94;
+  white-space:nowrap;
+}
+.tag svg{width:12px;height:12px;margin-right:6px;fill:#A68BCB}
+/* galeri süsleri: panel köşelerinde ve kart aralarında küme (baloncuk + yıldız + konfeti) */
+.gk{position:absolute;z-index:2;width:0;height:0;font-size:10px;pointer-events:none}
+.gk>*{position:absolute;display:block}
+.gk svg{overflow:visible}
+.gk-tl{top:0;left:0}
+.gk-tr{top:0;right:0}
+.gk-bl{bottom:0;left:0}
+.gk-br{bottom:0;right:0}
+.gk-ml,.gk-mr,.gk-tc,.gk-bc,.gm{display:none}
+.cf{border-radius:50%}
+.cf-l{background:#C6ABE3}
+.cf-d{background:#A68BCB}
+.cf-s{background:#C3C7CF}
+.cf-w{background:#FFFFFF;box-shadow:0 0 0 1.5px #C6ABE3}
+.cs{border-radius:3px;height:.36em;width:1.2em}
+.cs-l{background:#C6ABE3}
+.cs-s{background:#C3C7CF}
+.s-l{fill:#A68BCB}
+.s-s{fill:#B5B9C3}
+.s-w{fill:#FFFFFF}
+/* sol üst: ana küme */
+.gk-tl .k1{width:4.6em;height:4.6em;left:-1.3em;top:-2.3em}
+.gk-tl .k2{width:2em;height:2em;left:3.1em;top:-2.9em}
+.gk-tl .k3{width:1.8em;height:1.8em;left:5.5em;top:-.4em}
+.gk-tl .k4{width:1.1em;height:1.1em;left:.6em;top:2.6em}
+.gk-tl .k5{width:.7em;height:.7em;left:7.7em;top:-1.5em}
+.gk-tl .k6{width:.55em;height:.55em;left:2.6em;top:2.4em}
+.gk-tl .k7{width:.75em;height:.75em;left:-1em;top:3.2em}
+.gk-tl .k8{left:9.4em;top:.5em;-webkit-transform:rotate(32deg);transform:rotate(32deg)}
+/* sağ üst: hafif küme */
+.gk-tr .k1{width:3em;height:3em;right:-1em;top:-1.9em}
+.gk-tr .k2{width:1.5em;height:1.5em;right:2.9em;top:-.9em}
+.gk-tr .k3{width:.65em;height:.65em;right:5.3em;top:.9em}
+.gk-tr .k4{width:1em;height:1em;right:.5em;top:1.6em}
+.gk-tr .k5{right:6.8em;top:-.6em;-webkit-transform:rotate(-28deg);transform:rotate(-28deg)}
+/* sol alt: hafif küme */
+.gk-bl .k1{width:2.8em;height:2.8em;left:-.8em;bottom:-1.5em}
+.gk-bl .k2{width:1.4em;height:1.4em;left:3em;bottom:.5em}
+.gk-bl .k3{width:.6em;height:.6em;left:5.2em;bottom:2em}
+.gk-bl .k4{left:6.6em;bottom:.3em;-webkit-transform:rotate(24deg);transform:rotate(24deg)}
+.gk-bl .k5{width:.5em;height:.5em;left:1.4em;bottom:2.6em}
+/* sağ alt: ana küme */
+.gk-br .k1{width:5.2em;height:5.2em;right:-1.1em;bottom:-2.5em}
+.gk-br .k2{width:2.3em;height:2.3em;right:4em;bottom:-3em}
+.gk-br .k3{width:1.4em;height:1.4em;right:6.9em;bottom:.6em}
+.gk-br .k4{width:1.6em;height:1.6em;right:.1em;bottom:2.9em}
+.gk-br .k5{width:.7em;height:.7em;right:9.4em;bottom:-1.2em}
+.gk-br .k6{width:.55em;height:.55em;right:3.7em;bottom:1.6em}
+.gk-br .k7{width:.75em;height:.75em;right:-1em;bottom:4.9em}
+.gk-br .k8{right:8.8em;bottom:2.1em;-webkit-transform:rotate(-24deg);transform:rotate(-24deg)}
+
+/* ---------- 5. İletişim ---------- */
+.sec-ct{
+  background-color:#F1EAF7;
+  background-image:
+    radial-gradient(circle 220px at 3% 70%, rgba(211,194,224,.7) 0, rgba(211,194,224,0) 100%),
+    radial-gradient(circle 200px at 98% 88%, rgba(200,203,210,.55) 0, rgba(200,203,210,0) 100%),
+    linear-gradient(180deg, #F1EAF7 0%, #F8F5FB 100%);
+}
+.cb1,.cb2,.cs1{display:none}
+.ct-box{
+  position:relative;
+  max-width:980px;
+  margin:26px auto 0;
+  overflow:hidden;
+  background:#FFFFFF;
+  border:1px solid #EAE2F2;
+  border-radius:28px;
+  box-shadow:0 18px 40px rgba(58,42,74,.10);
+}
+.ct-a{
+  padding:28px 20px 30px;
+  text-align:center;
+  background-color:#F5EFFA;
+  background-image:
+    radial-gradient(circle 160px at 88% 12%, rgba(211,194,224,.75) 0, rgba(211,194,224,0) 100%),
+    linear-gradient(160deg, #FBF8FD 0%, #EFE6F7 100%);
+}
+.ct-logo{width:150px;height:auto;margin:0 auto 18px}
+.ct-line{max-width:20em;margin:0 auto;font-weight:700;font-size:18px;line-height:1.5;color:#3A2A4A}
+.ct-a .btn{margin-top:18px}
+.ct-list{padding:4px 20px 8px}
+.ci{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-box-align:start;
+  -webkit-align-items:flex-start;
+  align-items:flex-start;
+  padding:16px 0;
+  border-top:1px solid #F0EAF5;
+}
+.ci:first-child{border-top:0}
+.ci .ic{-webkit-box-flex:0;-webkit-flex:none;flex:none;width:46px;height:46px;padding:12px;margin:0 14px 0 0}
+.ci-b{-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0}
+.ci-l{display:block;font-weight:800;font-size:14px;line-height:1.3;letter-spacing:.04em;color:#6A4C94}
+.ci-v{display:block;margin-top:3px;font-weight:700;font-size:17px;line-height:1.45;color:#3A2A4A}
+a.ci-v{
+  display:inline-block;
+  min-height:44px;
+  margin:-7px 0 -10px;
+  padding:10px 0;
+  color:#5E4387;
+  text-decoration:underline;
+}
+a.ci-v:hover{color:#3A2A4A}
+
+/* ---------- Alt bilgi ---------- */
+.foot{
+  padding:20px 0 96px;
+  background:#EEE8F4;
+  border-top:1px solid #E2D8EC;
+  color:#3A2A4A;
+  font-size:15px;
+  text-align:center;
+}
+.foot p{font-weight:700}
+.back{
+  display:inline-block;
+  min-height:44px;
+  margin-top:4px;
+  padding:12px 16px;
+  color:#5E4387;
+  font-weight:800;
+  text-decoration:none;
+}
+.back:hover{text-decoration:underline}
+
+/* ---------- Mobil WhatsApp düğmesi ---------- */
+.fab{display:none}
+
+/* ---------- Hareketler ---------- */
+@-webkit-keyframes floatA{from{-webkit-transform:translate(0,0)}to{-webkit-transform:translate(6px,-22px)}}
+@keyframes floatA{from{transform:translate(0,0)}to{transform:translate(6px,-22px)}}
+@-webkit-keyframes floatB{from{-webkit-transform:translate(0,0)}to{-webkit-transform:translate(-10px,-16px)}}
+@keyframes floatB{from{transform:translate(0,0)}to{transform:translate(-10px,-16px)}}
+@-webkit-keyframes floatC{from{-webkit-transform:translate(0,-6px)}to{-webkit-transform:translate(8px,14px)}}
+@keyframes floatC{from{transform:translate(0,-6px)}to{transform:translate(8px,14px)}}
+@-webkit-keyframes tw{0%,100%{opacity:.35;-webkit-transform:scale(.62) rotate(0deg)}50%{opacity:1;-webkit-transform:scale(1) rotate(25deg)}}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.62) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
+@-webkit-keyframes rise{from{opacity:0;-webkit-transform:translateY(16px)}to{opacity:1;-webkit-transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@-webkit-keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* =========================================================
+   ≥600px: tablet
+   ========================================================= */
+@media (min-width:600px){
+  .wrap{padding:0 32px}
+  .hero{padding:48px 0 92px}
+  .logo-wrap img{width:260px}
+  .h1{font-size:42px}
+  .lead{font-size:19px}
+  .btn{
+    display:-webkit-inline-box;
+    display:-webkit-inline-flex;
+    display:inline-flex;
+    width:auto;
+    max-width:none;
+    margin:8px 6px 0;
+    vertical-align:middle;
+  }
+
+  .ft{
+    display:block;
+    width:31%;
+    width:calc(33.333% - 16px);
+    margin:8px;
+    padding:28px 14px 24px;
+    text-align:center;
+  }
+  .fts{margin:28px -8px 0}
+  .ev{padding:18px 10px 16px}
+  .ev-t{font-size:17px}
+  .ft .ic{width:86px;height:86px;padding:20px;margin:0 auto 14px}
+  .ft-t{font-size:22px}
+  .fam{font-size:32px}
+}
+
+/* =========================================================
+   ≥768px: geniş düzen
+   ========================================================= */
+@media (min-width:768px){
+  .sec{padding:64px 0 88px}
+  .wv{top:-47px;height:48px}
+  .wave-b{height:48px}
+  .st{font-size:40px}
+  .st-s{width:20px;height:20px;margin:0 14px;vertical-align:8px}
+
+  /* etkinlikler: 4 sütun */
+  .evs{margin:32px -8px 0}
+  .ev{width:23%;width:calc(25% - 16px);margin:8px;padding:24px 12px 20px}
+  .ev .ic{width:72px;height:72px;padding:17px;margin-bottom:12px}
+  .ev-t{font-size:19px}
+
+  /* galeri: üstte geniş salon, altında iki eşit kart */
+  .gal{max-width:1128px;margin:40px auto 0;padding:46px 34px 50px;border-radius:40px;background-size:26px 26px, 100% 100%, 100% 100%;background-position:13px 13px, 0 0, 0 0}
+  .gal-in{max-width:1040px}
+  .gt{width:50%;padding:9px}
+  .gt-w{width:100%}
+  .gt-w .ph{padding-top:50%}
+  .cd{padding:11px;border-radius:26px}
+  .cd:after{top:5px;right:5px;bottom:5px;left:5px;border-radius:21px}
+  .ph{border-radius:16px}
+  .tag{padding:11px 8px 4px;font-size:17px}
+  .tag svg{width:13px;height:13px;margin-right:7px}
+  .gk{font-size:13px}
+  .gk-ml,.gk-mr,.gk-tc,.gk-bc{display:block}
+  .gk-ml{top:50%;left:0}
+  .gk-mr{top:50%;right:0}
+  .gk-tc{top:0;left:50%}
+  .gk-bc{bottom:0;left:50%}
+  .gk-ml .k1{width:1.5em;height:1.5em;left:.6em;top:-1.6em}
+  .gk-ml .k2{width:.6em;height:.6em;left:1.5em;top:.6em}
+  .gk-ml .k3{width:.5em;height:.5em;left:.5em;top:1.7em}
+  .gk-mr .k1{width:1.1em;height:1.1em;right:.8em;top:-1.3em}
+  .gk-mr .k2{width:.6em;height:.6em;right:1.6em;top:.5em}
+  .gk-mr .k3{width:1.4em;height:1.4em;right:-.4em;top:1.3em}
+  .gk-tc .k1{width:.6em;height:.6em;left:-2.4em;top:1.4em}
+  .gk-tc .k2{width:1.3em;height:1.3em;left:-.65em;top:.9em}
+  .gk-tc .k3{width:.6em;height:.6em;left:1.8em;top:1.4em}
+  .gk-bc .k1{width:.55em;height:.55em;left:-2.2em;bottom:1.6em}
+  .gk-bc .k2{left:-.6em;bottom:1.4em;-webkit-transform:rotate(-20deg);transform:rotate(-20deg)}
+  .gk-bc .k3{width:.55em;height:.55em;left:1.8em;bottom:1.6em}
+  /* kart aralarının kesişiminde küçük madalyon */
+  .gm{
+    display:block;
+    position:absolute;
+    z-index:2;
+    left:50%;
+    bottom:-19px;
+    width:38px;
+    height:38px;
+    margin:0 0 0 -19px;
+    border:1px solid #D3BFEA;
+    border-radius:50%;
+    background:#FFFFFF;
+    box-shadow:0 6px 14px rgba(106,76,148,.16);
+    pointer-events:none;
+  }
+  .gm svg{position:absolute;left:10px;top:10px;width:16px;height:16px;fill:#A68BCB}
+
+  /* iletişim: iki sütun */
+  .cb1,.cb2,.cs1{display:block}
+  .cb1{width:120px;height:120px;left:-40px;top:34%}
+  .cb2{width:56px;height:56px;right:5%;top:70px}
+  .cs1{width:18px;height:18px;left:8%;top:90px}
+  .ct-box{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    margin-top:36px;
+  }
+  .ct-a{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-orient:vertical;
+    -webkit-flex-direction:column;
+    flex-direction:column;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+    -webkit-box-pack:center;
+    -webkit-justify-content:center;
+    justify-content:center;
+    -webkit-box-flex:0;
+    -webkit-flex:none;
+    flex:none;
+    width:40%;
+    padding:40px 28px;
+  }
+  .ct-a .btn{margin:22px 0 0}
+  .ct-list{-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;padding:14px 36px}
+  .ci{padding:20px 0}
+  .ci .ic{width:52px;height:52px;padding:14px;margin-right:18px}
+
+  .foot{padding:18px 0}
+  .foot .wrap{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-pack:justify;
+    -webkit-justify-content:space-between;
+    justify-content:space-between;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+  }
+  .back{margin:0 -16px 0 0}
+
+  /* hero baloncukları — geniş yerleşim */
+  .hb1{width:130px;height:130px;right:5%;top:9%}
+  .hb2{width:60px;height:60px;left:8%;top:13%}
+  .hb3{width:96px;height:96px;left:3%;top:56%}
+  .hb4{width:38px;height:38px;right:18%;top:86%}
+  .hb7{display:block;width:220px;height:220px;right:-70px;bottom:-90px;top:auto;opacity:.8}
+  .hs1{width:20px;height:20px;right:17%;top:12%}
+  .hs2{width:16px;height:16px;left:17%;top:22%}
+  .hs3{display:block;width:18px;height:18px;left:13%;top:82%}
+  .hs4{display:block;width:14px;height:14px;right:9%;top:58%}
+}
+
+/* =========================================================
+   ≥1024px: masaüstü
+   ========================================================= */
+@media (min-width:1024px){
+  .hero{padding:60px 0 118px}
+  .logo-wrap img{width:320px}
+  .h1{font-size:54px;margin-top:18px}
+  .lead{font-size:20px;margin-top:14px}
+  .btns{margin-top:30px}
+  .btn{font-size:19px;padding:14px 30px 12px;min-height:58px;margin:8px 8px 0}
+  .btn .bi{width:24px;height:24px}
+}
+/* geniş ekran: süs kümeleri biraz büyür */
+@media (min-width:1200px){
+  .gk{font-size:16px}
+  .gal{padding:50px 40px 54px}
+}
+@media (min-width:1200px){
+  .hb5,.hb6{display:block}
+  .hb5{width:30px;height:30px;left:21%;top:40%}
+  .hb6{width:52px;height:52px;right:21%;top:32%}
+}
+
+/* ---------- Mobil: yüzen WhatsApp düğmesi ---------- */
+@media (max-width:767px){
+  .fab{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+    -webkit-box-pack:center;
+    -webkit-justify-content:center;
+    justify-content:center;
+    position:fixed;
+    z-index:50;
+    right:16px;
+    bottom:16px;
+    bottom:calc(16px + env(safe-area-inset-bottom));
+    width:58px;
+    height:58px;
+    border:3px solid #FFFFFF;
+    border-radius:50%;
+    color:#FFFFFF;
+    background-color:#6E4F9A;
+    background-image:linear-gradient(135deg, #8A6BB5 0%, #5E4387 100%);
+    box-shadow:0 10px 24px rgba(94,67,135,.38);
+  }
+  .fab svg{width:28px;height:28px}
+}
+
+/* ---------- Hareket azaltma tercihi ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+    -webkit-animation:none !important;
+    animation:none !important;
+    -webkit-transition:none !important;
+    transition:none !important;
+  }
+}
+
+/* =========================================================
+   minievent.tr ekleri (build.py ekler — elle düzenleme yok)
+   Sayfanın kendi kuralıyla yazıldı: değişken yok, gap yok.
+   ========================================================= */
+
+/* ---------- 4b. Biletli etkinlikler ---------- */
+.sec-bt{
+  background-color:#F5F0FA;
+  background-image:
+    radial-gradient(circle 230px at 96% 16%, rgba(211,194,224,.55) 0, rgba(211,194,224,0) 100%),
+    radial-gradient(circle 200px at 3% 88%, rgba(200,203,210,.45) 0, rgba(200,203,210,0) 100%),
+    linear-gradient(180deg, #F5F0FA 0%, #FBF8FD 100%);
+}
+.bb1,.bb2,.bs1{display:none}
+.bt-box{
+  position:relative;
+  max-width:980px;
+  margin:26px auto 0;
+  overflow:hidden;
+  background:#FFFFFF;
+  border:1px solid #EAE2F2;
+  border-radius:28px;
+  box-shadow:0 18px 40px rgba(58,42,74,.10);
+}
+.bt-a{
+  padding:28px 20px 30px;
+  text-align:center;
+  background-color:#F5EFFA;
+  background-image:
+    radial-gradient(circle 160px at 12% 10%, rgba(211,194,224,.75) 0, rgba(211,194,224,0) 100%),
+    linear-gradient(160deg, #FBF8FD 0%, #EFE6F7 100%);
+}
+.bt-a .ic{width:72px;height:72px;padding:17px;margin:0 auto 14px}
+.bt-t{
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:28px;
+  line-height:1.15;
+  color:#3A2A4A;
+}
+.bt-d{
+  display:inline-block;
+  max-width:100%;
+  margin-top:12px;
+  padding:7px 16px 6px;
+  border:1px solid #E0D2EC;
+  border-radius:18px;
+  background:#FFFFFF;
+  font-weight:800;
+  font-size:16px;
+  line-height:1.4;
+  color:#5E4387;
+}
+.bt-d1{display:block;font-size:17px}
+.bt-d2{display:block;font-weight:700;font-size:15px;color:#6A4C94}
+/* görsel olarak gizli ayraç: metinde durur, ekranda satır sonuna dönüşür */
+.ay{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bt-a .btn{margin-top:20px}
+.bt-a .btn .bi{width:22px;height:22px}
+.bt-u{margin-top:10px;font-weight:700;font-size:15px;line-height:1.4;color:#6A4C94;word-wrap:break-word;overflow-wrap:break-word}
+.bt-u b{font-weight:800}
+.bt-u a{color:#5E4387}
+.bt-b{padding:10px 20px 24px}
+.bt-kv{margin:0;padding:0}
+.bt-r{padding:13px 0;border-top:1px solid #F0EAF5}
+.bt-r:first-child{border-top:0}
+.bt-k{display:block;margin:0;font-weight:800;font-size:14px;line-height:1.3;letter-spacing:.04em;color:#6A4C94}
+.bt-v{display:block;margin:3px 0 0;font-weight:700;font-size:17px;line-height:1.45;color:#3A2A4A}
+.bt-inc{
+  margin-top:10px;
+  padding:18px 18px 14px;
+  border:1px solid #EEE6F5;
+  border-radius:20px;
+  background:#FAF7FC;
+}
+.bt-h{
+  margin:0;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:19px;
+  line-height:1.25;
+  color:#3A2A4A;
+}
+.bt-l{margin-top:6px}
+.bt-l li{position:relative;padding:5px 0 5px 26px;font-weight:600;font-size:16px;line-height:1.45;color:#3A2A4A}
+.bt-l svg{position:absolute;left:0;top:9px;width:14px;height:14px}
+.bt-n{
+  margin-top:16px;
+  font-family:'Dancing Script','Brush Script MT',cursive;
+  font-weight:700;
+  font-size:23px;
+  line-height:1.25;
+  color:#6A4C94;
+}
+.bt-n svg{display:inline-block;width:20px;height:20px;margin:0 8px 0 0;vertical-align:-2px;fill:#C6ABE3}
+.sec-bt .extra{margin-top:24px}
+.sec-bt .xt a{color:#5E4387;white-space:nowrap}
+
+/* ---------- İletişim: firma bilgileri ---------- */
+.fb{
+  position:relative;
+  max-width:980px;
+  margin:18px auto 0;
+  padding:18px 20px 8px;
+  background:#FFFFFF;
+  background:rgba(255,255,255,.78);
+  border:1px solid #E6DCEF;
+  border-radius:24px;
+}
+.fb-h{
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:18px;
+  line-height:1.3;
+  color:#3A2A4A;
+}
+.fb-h svg{display:inline-block;width:13px;height:13px;margin:0 9px 0 0;vertical-align:0}
+.fb-l{margin:6px 0 0;padding:0}
+.fb-i{padding:10px 0;border-top:1px solid #EEE6F5}
+.fb-k{display:block;margin:0;font-weight:800;font-size:14px;line-height:1.3;letter-spacing:.04em;color:#6A4C94}
+.fb-v{display:block;margin:2px 0 0;font-weight:700;font-size:15px;line-height:1.5;color:#3A2A4A;word-wrap:break-word;overflow-wrap:break-word}
+.fb-v a{color:#5E4387}
+.fb-p{display:block}
+/* bilet satırı: parçalar dar ekranda alt alta, geniş ekranda (1200+) yan yana */
+.bt-p{display:block}
+.bt-s{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (min-width:1200px){
+  .bt-p{display:inline}
+  .bt-s{position:static;width:auto;height:auto;margin:0;overflow:visible;clip:auto}
+}
+
+@media (min-width:600px){
+  .bt-r{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-align:baseline;
+    -webkit-align-items:baseline;
+    align-items:baseline;
+  }
+  .bt-k{-webkit-box-flex:0;-webkit-flex:none;flex:none;width:118px;padding-right:12px}
+  .bt-v{-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0;margin-top:0}
+  .bt-l{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-flex-wrap:wrap;
+    flex-wrap:wrap;
+  }
+  .bt-l li{width:50%;padding-right:12px}
+}
+
+@media (min-width:768px){
+  .bb1,.bb2,.bs1{display:block}
+  .bb1{width:64px;height:64px;left:4%;top:92px}
+  .bb2{width:110px;height:110px;right:-34px;top:46%}
+  .bs1{width:18px;height:18px;right:9%;top:84px}
+  .bt-box{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    margin-top:36px;
+  }
+  .bt-a{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-orient:vertical;
+    -webkit-flex-direction:column;
+    flex-direction:column;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+    -webkit-box-pack:center;
+    -webkit-justify-content:center;
+    justify-content:center;
+    -webkit-box-flex:0;
+    -webkit-flex:none;
+    flex:none;
+    width:40%;
+    padding:40px 28px;
+  }
+  .bt-a .ic{width:84px;height:84px;padding:20px}
+  .bt-t{font-size:32px}
+  .bt-n{font-size:26px}
+  .bt-a .btn{margin:22px 0 0}
+  .bt-b{-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0;padding:22px 36px 28px}
+  .bt-l li{width:100%}
+  .sec-bt .extra{margin-top:30px}
+
+  .fb{margin-top:22px;padding:22px 36px 12px}
+  .fb-l{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-flex-wrap:wrap;
+    flex-wrap:wrap;
+    margin:8px -14px 0;
+  }
+  .fb-i{width:50%;padding:11px 14px}
+  .fb-i.fb-w,.fb-i.fb-y2{width:100%}
+  .fb-v{font-size:16px}
+}
+@media (min-width:1024px){
+  .fb-i,.fb-i.fb-y2{width:33.333%}
+  .fb-i.fb-w{width:100%}
+  .fb-i.fb-u3{width:66.667%}
+}
+@media (max-width:399px){
+  /* dar ekranda ışıltılar başlıkla aynı satırda kalsın */
+  .sec-bt .st{font-size:28px}
+  .sec-bt .st-s{width:14px;height:14px;margin:0 8px}
+}
+@media (max-width:359px){
+  .sec-bt .st-s{display:none}
+}
+
+/* ---------- Alt bilgi: yasal bağlantılar + ödeme logoları ---------- */
+.lg{max-width:1160px;margin:0 auto;padding:0 20px}
+.lg ul{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  -webkit-box-pack:center;
+  -webkit-justify-content:center;
+  justify-content:center;
+  margin:0;
+  padding:4px 0 10px;
+  list-style:none;
+  border-bottom:1px solid #E2D8EC;
+}
+.lg li{margin:0;padding:0}
+.lg a{
+  display:inline-block;
+  min-height:44px;
+  padding:12px 12px 10px;
+  color:#5E4387;
+  font-weight:800;
+  font-size:15px;
+  line-height:1.4;
+  text-decoration:none;
+}
+.lg a:hover{text-decoration:underline}
+.lg a[aria-current]{color:#3A2A4A;text-decoration:underline}
+.pay{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  -webkit-box-pack:center;
+  -webkit-justify-content:center;
+  justify-content:center;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  padding:12px 0 6px;
+  border-bottom:1px solid #E2D8EC;
+}
+.pay img{display:block;width:100%;max-width:429px;height:auto;margin:6px 0}
+
+/* ---------- Henüz girilmemiş değer (yalnız önizleme) ---------- */
+.eksik{
+  display:inline-block;
+  padding:0 10px;
+  border:1px dashed #BFA8D8;
+  border-radius:999px;
+  background:#F7F2FB;
+  color:#6A4C94;
+  font-weight:700;
+  font-size:14px;
+  line-height:1.6;
+  white-space:nowrap;
+  vertical-align:1px;
+}
+@media (max-width:599px){
+  /* dar ekranda dört bağlantı tek sütun, eşit aralıklı */
+  .lg ul{
+    -webkit-box-orient:vertical;
+    -webkit-flex-direction:column;
+    flex-direction:column;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+    padding:8px 0 12px;
+  }
+  .lg a{padding:11px 12px 9px}
+  .pay img{max-width:320px}
+}
+@media (max-width:767px){
+  .pay{padding-bottom:10px;margin-bottom:14px}
+}
+@media (min-width:768px){
+  .lg{padding:0 32px}
+  .lg ul{padding:6px 0 8px}
+}
+</style>
+</head>
+<body>
+
+<!-- tekrar kullanılan ikonlar -->
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="i-spk" viewBox="0 0 24 24"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" d="M12 3.2a8.8 8.8 0 0 0-7.6 13.2L3.2 20.8l4.5-1.2A8.8 8.8 0 1 0 12 3.2z"/><path fill="currentColor" transform="translate(7.1 7.1) scale(.41)" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></symbol>
+</svg>
+
+<!-- ================= 1. HERO ================= -->
+<header class="hero">
+  <div class="deco" aria-hidden="true">
+    <span class="bub bl hb1 f2"></span>
+    <span class="bub bg hb2 f1"></span>
+    <span class="bub bl hb3 f3"></span>
+    <span class="bub bg hb4 f2"></span>
+    <span class="bub bsl hb5 f1"></span>
+    <span class="bub bg hb6 f3"></span>
+    <span class="bub bsl hb7 f2"></span>
+    <svg class="spk lil hs1" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    <svg class="spk sil hs2 d2" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    <svg class="spk lil hs3 d3" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    <svg class="spk sil hs4" focusable="false"><use xlink:href="#i-spk"></use></svg>
+  </div>
+
+  <div class="wrap hero-c">
+    <div class="logo-wrap"><img src="/mini-event/assets/me-logo.png" width="900" height="617" alt="Mini Event"></div>
+    <h1 class="h1">İncek’te <span class="scr">bahçeli</span> <span class="nw">etkinlik mekânı</span></h1>
+    <p class="lead">Kapalı salonu ve bahçesiyle <span class="nw">tek gruba özel kiralanır.</span></p>
+    <p class="btns">
+      <a class="btn btn-p" href="https://wa.me/905302203257?text=Merhaba%2C%20Mini%20Event%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="bi" aria-hidden="true" focusable="false"><use xlink:href="#i-wa"></use></svg>WhatsApp’tan yazın</a>
+      <a class="btn btn-s" href="tel:+905302203257"><svg class="bi" aria-hidden="true" focusable="false"><use xlink:href="#i-tel"></use></svg>Ara: 0530 220 32 57</a>
+    </p>
+  </div>
+
+  <svg class="wave-b" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#FFFFFF" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
+</header>
+
+<main>
+
+  <!-- ================= 2. ETKİNLİKLER ================= -->
+  <section class="sec sec-ev" aria-labelledby="h-ev">
+    <div class="wrap">
+      <h2 class="st" id="h-ev"><svg class="st-s lil tw" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Etkinlikler<svg class="st-s sil tw d2" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg></h2>
+
+      <ul class="evs">
+        <li class="ev">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 20v-5.5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2V20"/><path d="M3 20h18"/><path d="M4.5 15.6c1.25 1.1 2.5 1.1 3.75 0s2.5-1.1 3.75 0 2.5 1.1 3.75 0 2.5-1.1 3.75 0"/><path d="M12 12.5V8.6"/><path fill="currentColor" stroke="none" d="M12 3.4c1 1.1 1.4 2 1.1 2.8a1.2 1.2 0 0 1-2.2 0c-.3-.8.1-1.7 1.1-2.8z"/></svg></span>
+          <span class="ev-t">Çocuk doğum günü</span>
+        </li>
+        <li class="ev">
+          <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="15.6" r="5"/><path d="M12 8.6C10.3 6 7.4 5.3 7 6.9c-.4 1.6 2.4 2.4 5 1.7z"/><path d="M12 8.6c1.7-2.6 4.6-3.3 5-1.7.4 1.6-2.4 2.4-5 1.7z"/><path d="M11.2 9.1l-1.3 2.2M12.8 9.1l1.3 2.2"/></svg></span>
+          <span class="ev-t">Söz</span>
+        </li>
+        <li class="ev">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14.5" r="5"/><circle cx="15" cy="14.5" r="5"/><path fill="currentColor" stroke="none" d="M15 3l.8 1.8 1.8.8-1.8.8-.8 1.8-.8-1.8-1.8-.8 1.8-.8z"/></svg></span>
+          <span class="ev-t">Nişan</span>
+        </li>
+        <li class="ev">
+          <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 13h17c0 3.9-3.8 7-8.5 7s-8.5-3.1-8.5-7z"/><path d="M9 13V9.4M15 13V9.4"/><path fill="currentColor" stroke="none" d="M9 4.6c.8.9 1.1 1.6.9 2.2a.95.95 0 0 1-1.8 0c-.2-.6.1-1.3.9-2.2zM15 4.6c.8.9 1.1 1.6.9 2.2a.95.95 0 0 1-1.8 0c-.2-.6.1-1.3.9-2.2z"/><path d="M8 16.2h.01M12 16.8h.01M16 16.2h.01"/></svg></span>
+          <span class="ev-t">Kına</span>
+        </li>
+        <li class="ev">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5c0-1.6.6-2.8 1.5-2.8s1.5 1.2 1.5 2.8"/><path d="M8.5 5.5h7V8h-7z"/><path d="M9 8h6v10.5a2.5 2.5 0 0 1-2.5 2.5h-1A2.5 2.5 0 0 1 9 18.5z"/><path d="M9 12h2.5M9 15h2.5"/></svg></span>
+          <span class="ev-t">Baby shower</span>
+        </li>
+        <li class="ev">
+          <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="6.5" r="2.5"/><circle cx="16.5" cy="6.5" r="2.5"/><circle cx="12" cy="12.3" r="2"/><path d="M3 20v-2.5A4.5 4.5 0 0 1 7.5 13c.9 0 1.7.3 2.4.7"/><path d="M21 20v-2.5a4.5 4.5 0 0 0-4.5-4.5c-.9 0-1.7.3-2.4.7"/><path d="M8.5 20.5V20a3.5 3.5 0 0 1 7 0v.5"/></svg></span>
+          <span class="ev-t">Aile davetleri</span>
+        </li>
+        <li class="ev">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h12v3.5A5.5 5.5 0 0 1 10.5 19h-1A5.5 5.5 0 0 1 4 13.5z"/><path d="M16 11.5h1.2a2.3 2.3 0 0 1 0 4.6h-1.6"/><path d="M3 21.5h14"/><path d="M8 3.5c-.9.9.9 1.9 0 3.5M12 3.5c-.9.9.9 1.9 0 3.5"/><path fill="currentColor" stroke="none" d="M10 12.4c-.5-.7-1.7-.5-1.7.4 0 .9 1.7 1.9 1.7 1.9s1.7-1 1.7-1.9c0-.9-1.2-1.1-1.7-.4z"/></svg></span>
+          <span class="ev-t">Kadın buluşmaları</span>
+        </li>
+        <li class="ev">
+          <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c-4.7 0-8.5 3.6-8.5 8.2s3.8 8.3 8.5 8.3c1.1 0 1.7-.7 1.7-1.5 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.9.7-1.6 1.6-1.6h1.9c2.6 0 4.6-2 4.6-4.6 0-3.6-3.9-6.6-9-6.6z"/><g fill="currentColor" stroke="none"><circle cx="7.6" cy="11.4" r="1.15"/><circle cx="9.8" cy="7.5" r="1.15"/><circle cx="14.3" cy="7.2" r="1.15"/><circle cx="17.1" cy="10.5" r="1.15"/></g></svg></span>
+          <span class="ev-t">Workshop</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ================= 3. MEKÂN ================= -->
+  <section class="sec sec-mk" aria-labelledby="h-mk">
+    <svg class="wv" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#F3EEF8" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
+    <div class="wrap">
+      <h2 class="st" id="h-mk"><svg class="st-s sil tw" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Mekân<svg class="st-s lil tw d2" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg></h2>
+
+      <ul class="fts">
+        <li class="ft">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.2V20h14V9.2"/><path d="M3.5 20h17"/><path d="M7.5 11.8c1.5 1 3 1.5 4.5 1.5s3-.5 4.5-1.5"/><path stroke-width="2.2" d="M9.2 13h.01M12 13.4h.01M14.8 13h.01"/><path d="M10 20v-3.5h4V20"/></svg></span>
+          <h3 class="ft-t">Kapalı salon</h3>
+        </li>
+        <li class="ft">
+          <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8.5" r="5"/><path d="M10 13.5v7M10 16.5l2-2"/><path d="M3 20.5h18"/><path d="M18 20.5V17"/><circle cx="18" cy="15.3" r="1.7"/></svg></span>
+          <h3 class="ft-t">Bahçe</h3>
+        </li>
+        <li class="ft">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5.5M9 21V5.5"/><path d="M5 9.5h4M5 13h4M5 16.5h4"/><path d="M9 6c3.4 0 4.9 2.6 6.3 6.6S18.2 19 21 19"/><path d="M9 9.6c2.3 0 3.5 1.8 4.7 5S16.5 21 19.5 21"/><path d="M3.5 21H21"/></svg></span>
+          <h3 class="ft-t">Çocuk oyun alanı</h3>
+        </li>
+      </ul>
+
+      <div class="extra">
+        <p class="xt"><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Süsleme, ikram ve garson hizmeti isteğe göre eklenir.</p>
+        <p class="fam"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.9a4.2 4.2 0 0 1 7.5 2.6c0 5.4-7.5 10-7.5 10z"/></svg>Alkolsüz, aile odaklı <span class="nw">bir mekândır.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4. FOTOĞRAFLAR ================= -->
+  <section class="sec sec-ph" aria-labelledby="h-ph">
+    <svg class="wv" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#FFFFFF" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
+    <div class="wrap wrap-w">
+      <h2 class="st" id="h-ph"><svg class="st-s lil tw" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Fotoğraflar<svg class="st-s sil tw d2" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg></h2>
+
+      <div class="gal">
+        <div class="gk gk-tl" aria-hidden="true"><span class="bub bl k1"></span><span class="bub bg k2"></span><svg class="k3 s-l" focusable="false"><use xlink:href="#i-spk"></use></svg><svg class="k4 s-s" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-l k5"></i><i class="cf cf-s k6"></i><i class="cf cf-w k7"></i><i class="cs cs-l k8"></i></div>
+        <div class="gk gk-tr" aria-hidden="true"><span class="bub bsl k1"></span><svg class="k2 s-l" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-l k3"></i><svg class="k4 s-s" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cs cs-s k5"></i></div>
+        <div class="gk gk-bl" aria-hidden="true"><span class="bub bl k1"></span><svg class="k2 s-s" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-d k3"></i><i class="cs cs-l k4"></i><i class="cf cf-w k5"></i></div>
+        <div class="gk gk-br" aria-hidden="true"><span class="bub bg k1"></span><span class="bub bl k2"></span><svg class="k3 s-l" focusable="false"><use xlink:href="#i-spk"></use></svg><svg class="k4 s-s" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-l k5"></i><i class="cf cf-s k6"></i><i class="cf cf-w k7"></i><i class="cs cs-s k8"></i></div>
+        <div class="gk gk-ml" aria-hidden="true"><svg class="k1 s-l" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-l k2"></i><i class="cf cf-s k3"></i></div>
+        <div class="gk gk-mr" aria-hidden="true"><svg class="k1 s-s" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-w k2"></i><span class="bub bsl k3"></span></div>
+        <div class="gk gk-tc" aria-hidden="true"><i class="cf cf-s k1"></i><svg class="k2 s-l" focusable="false"><use xlink:href="#i-spk"></use></svg><i class="cf cf-l k3"></i></div>
+        <div class="gk gk-bc" aria-hidden="true"><i class="cf cf-l k1"></i><i class="cs cs-s k2"></i><i class="cf cf-s k3"></i></div>
+        <div class="gal-in">
+          <figure class="gt gt-w"><div class="cd"><div class="ph"><img src="/mini-event/assets/foto/galeri_salon.jpg" width="1024" height="512" loading="lazy" decoding="async" alt="Çocuk masalarıyla kurulmuş salon ve bahçeye bakan pencereler"></div><figcaption class="tag"><svg aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Salon</figcaption></div><span class="gm" aria-hidden="true"><svg focusable="false"><use xlink:href="#i-spk"></use></svg></span></figure>
+          <figure class="gt"><div class="cd"><div class="ph"><img src="/mini-event/assets/foto/galeri_dogum_gunu.jpg" width="1024" height="683" loading="lazy" decoding="async" alt="Balon süslemeli doğum günü köşesi"></div><figcaption class="tag"><svg aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Doğum günü</figcaption></div></figure>
+          <figure class="gt"><div class="cd"><div class="ph"><img src="/mini-event/assets/foto/galeri_ikram.jpg" width="966" height="644" loading="lazy" decoding="async" alt="İkram masası"></div><figcaption class="tag"><svg aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>İkram</figcaption></div></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4b. BİLETLİ ETKİNLİKLER (minievent.tr eki) ================= -->
+  <section class="sec sec-bt" id="biletli" aria-labelledby="h-bt">
+    <svg class="wv" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#F5F0FA" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
+    <div class="deco" aria-hidden="true">
+      <span class="bub bg bb1 f1"></span>
+      <span class="bub bl bb2 f3"></span>
+      <svg class="spk lil bs1 d2" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    </div>
+    <div class="wrap">
+      <h2 class="st" id="h-bt"><svg class="st-s lil tw" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Biletli etkinlikler<svg class="st-s sil tw d2" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg></h2>
+
+      <article class="bt-box" aria-labelledby="h-bt1">
+        <div class="bt-a">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="4.2" rx="1.2"/><path d="M5 13.2v7.3h14v-7.3"/><path d="M12 9v11.5"/><path d="M12 9c-1.4-3.6-5.6-4.3-5.6-1.7C6.4 8.9 9.3 9 12 9z"/><path d="M12 9c1.4-3.6 5.6-4.3 5.6-1.7 0 1.6-2.9 1.7-5.6 1.7z"/><path fill="currentColor" stroke="none" d="M19.5 1.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z"/></svg></span>
+          <h3 class="bt-t" id="h-bt1">Yılbaşı Partisi</h3>
+          <p class="bt-d"><span class="bt-d1">27 Aralık Pazar</span><span class="ay"> · </span><span class="bt-d2"><span class="nw">13:00–16:00</span>&nbsp;· İncek</span></p>
+          <a class="btn btn-p" href="https://minievent.com.tr/yilbasi"><svg class="bi" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5V6.5a1 1 0 0 1 1-1h15a1 1 0 0 1 1 1v2a2.5 2.5 0 0 0 0 5v2a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1v-2a2.5 2.5 0 0 0 0-5z"/><path d="M14.5 6v2M14.5 11v1.5M14.5 15.5v.5"/></svg>Kayıt ol</a>
+          <p class="bt-u"><b>Kayıt:</b> <a href="https://minievent.com.tr/yilbasi">minievent.com.tr/yilbasi</a></p>
+        </div>
+        <div class="bt-b">
+          <dl class="bt-kv">
+            <div class="bt-r"><dt class="bt-k">Bilet</dt><dd class="bt-v"><span class="bt-p"><span class="nw">4.500 TL</span> (KDV dahil)</span><span class="bt-s"> · </span><span class="bt-p"><span class="nw">1 yetişkin + 1 çocuk</span></span></dd></div>
+            <div class="bt-r"><dt class="bt-k">Ek çocuk</dt><dd class="bt-v"><span class="nw">1.500 TL</span> (KDV dahil)</dd></div>
+            <div class="bt-r"><dt class="bt-k">Kontenjan</dt><dd class="bt-v">15 aile</dd></div>
+            <div class="bt-r"><dt class="bt-k">Ödeme</dt><dd class="bt-v">Etkinlik günü girişte, nakit veya kart</dd></div>
+          </dl>
+          <div class="bt-inc">
+            <h4 class="bt-h">Bilete dahil</h4>
+            <ul class="bt-l">
+              <li><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Noel Baba ile buluşma ve hediye anı</li>
+              <li><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Animatör eşliğinde oyunlar ve eğlence</li>
+              <li><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Yılbaşı fotoğraf köşesi, Noel Baba ile fotoğraf</li>
+              <li><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Yeni yıla özel ikram masası</li>
+              <li><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Yılbaşı pastası</li>
+            </ul>
+          </div>
+          <p class="bt-n"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.2 4.2 0 0 1 12 7.9a4.2 4.2 0 0 1 7.5 2.6c0 5.4-7.5 10-7.5 10z"/></svg>Çocuklar velisiyle katılır.</p>
+        </div>
+      </article>
+
+      <div class="extra">
+        <p class="xt"><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Doğum günü, söz, nişan, kına ve diğer etkinlikler için mekân kiralama: bilgi ve fiyat için WhatsApp’tan yazın: <a class="nw" href="https://wa.me/905302203257?text=Merhaba%2C%20Mini%20Event%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">0530 220 32 57</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 5. İLETİŞİM ================= -->
+  <section class="sec sec-ct" aria-labelledby="h-ct">
+    <svg class="wv" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#F1EAF7" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
+    <div class="deco" aria-hidden="true">
+      <span class="bub bl cb1 f3"></span>
+      <span class="bub bg cb2 f1"></span>
+      <svg class="spk sil cs1 d3" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    </div>
+    <div class="wrap">
+      <h2 class="st" id="h-ct"><svg class="st-s sil tw" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>İletişim<svg class="st-s lil tw d2" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg></h2>
+
+      <address class="ct-box">
+        <div class="ct-a">
+          <img class="ct-logo" src="/mini-event/assets/me-logo-duz.png" width="900" height="598" loading="lazy" decoding="async" alt="Mini Event">
+          <p class="ct-line">Bilgi ve rezervasyon için WhatsApp’tan yazabilirsiniz.</p>
+          <a class="btn btn-p" href="https://wa.me/905302203257?text=Merhaba%2C%20Mini%20Event%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg class="bi" aria-hidden="true" focusable="false"><use xlink:href="#i-wa"></use></svg>WhatsApp’tan yazın</a>
+        </div>
+
+        <ul class="ct-list">
+          <li class="ci">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><use xlink:href="#i-tel"></use></svg></span>
+            <div class="ci-b">
+              <span class="ci-l">Telefon</span>
+              <a class="ci-v" href="tel:+905302203257">0530 220 32 57</a>
+            </div>
+          </li>
+          <li class="ci">
+            <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg></span>
+            <div class="ci-b">
+              <span class="ci-l">Adres</span>
+              <span class="ci-v">Kızılcaşar Mah. 2737. Sk. No:19/B, <span class="nw">Gölbaşı / Ankara</span> (İncek)</span>
+              <a class="btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=K%C4%B1z%C4%B1lca%C5%9Far%20Mah.%202737.%20Sk.%20No%3A19%20G%C3%B6lba%C5%9F%C4%B1%20Ankara" target="_blank" rel="noopener">Yol tarifi<span class="arr" aria-hidden="true">→</span></a>
+            </div>
+          </li>
+          <li class="ci">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".9" fill="currentColor" stroke="none"/></svg></span>
+            <div class="ci-b">
+              <span class="ci-l">Instagram</span>
+              <a class="ci-v" href="https://instagram.com/minieventcom" target="_blank" rel="noopener">@minieventcom</a>
+            </div>
+          </li>
+          <li class="ci">
+            <span class="ic ic-s" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+            <div class="ci-b">
+              <span class="ci-l">Çalışma saatleri</span>
+              <span class="ci-v">Her gün 09:00–22:00</span>
+            </div>
+          </li>
+        </ul>
+      </address>
+      <div class="fb" role="group" aria-labelledby="h-fb">
+        <h3 class="fb-h" id="h-fb"><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Firma bilgileri</h3>
+        <dl class="fb-l">
+          <div class="fb-i"><dt class="fb-k">Ad Soyad</dt><dd class="fb-v">Gamze Akçadağ</dd></div>
+          <div class="fb-i"><dt class="fb-k">İşletme adı</dt><dd class="fb-v"><span class="nw">Mini Event</span></dd></div>
+          <div class="fb-i"><dt class="fb-k">Vergi kimlik no</dt><dd class="fb-v">9440443757</dd></div>
+          <div class="fb-i"><dt class="fb-k">Merkez adresi</dt><dd class="fb-v">Kızılcaşar Mah. 2737. Sk. No:19/B, <span class="nw">Gölbaşı / Ankara</span></dd></div>
+          <div class="fb-i"><dt class="fb-k">E-posta</dt><dd class="fb-v"><a href="mailto:info@minievent.com.tr">info@minievent.com.tr</a></dd></div>
+          <div class="fb-i"><dt class="fb-k">Meslek odası</dt><dd class="fb-v">Ankara Esnaf ve Sanatkârlar Odası</dd></div>
+          <div class="fb-i fb-w"><dt class="fb-k">Meslek kuralları</dt><dd class="fb-v"><span class="fb-p">5362 sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanunu</span><span class="ay"> · </span><span class="fb-p"><a href="https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5362.pdf" target="_blank" rel="noopener">mevzuat.gov.tr/mevzuatmetin/1.5.5362.pdf</a></span></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="lg">
+    <nav aria-label="Yasal bilgiler"><ul>
+      <li><a href="/hakkimizda/">Hakkımızda</a></li>
+      <li><a href="/gizlilik/">Gizlilik ve Kişisel Veriler</a></li>
+      <li><a href="/mesafeli-satis-sozlesmesi/">Mesafeli Satış Sözleşmesi</a></li>
+      <li><a href="/teslimat-iade/">Teslimat ve İade Şartları</a></li>
+    </ul></nav>
+    <div class="pay">
+      <img src="/odeme-logolari/iyzico-ile-ode.svg" alt="iyzico ile Öde · Mastercard · Visa · American Express · Troy" width="429" height="32" loading="lazy" decoding="async">
+    </div>
+  </div>
+  <div class="wrap">
+    <p>Mini Event · İncek, Ankara</p>
+    <a class="back" href="https://minibeauty.com.tr/">← Giriş</a>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/905302203257?text=Merhaba%2C%20Mini%20Event%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp’tan yazın"><svg aria-hidden="true" focusable="false"><use xlink:href="#i-wa"></use></svg></a>
+
+</body>
+</html>

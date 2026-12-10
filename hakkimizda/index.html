@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hakkımızda · Mini Event</title>
+<meta name="theme-color" content="#7E5FA8">
+<link rel="canonical" href="https://minievent.tr/hakkimizda/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&amp;family=Dancing+Script:wght@700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap">
+<style>
+/* =========================================================
+   Mini Event — yasal sayfalar ortak kabuğu
+   Renkler, yazı tipleri, düğme ve baloncuk dili ana sayfadan
+   (/mini-event/) birebir alınmıştır. Değişken yok, gap yok.
+   ========================================================= */
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{
+  margin:0;
+  background:#FAF8FC;
+  color:#3A2A4A;
+  font-family:'Nunito','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  font-size:17px;
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+img,svg{display:block}
+h1,h2,h3,p,ul,ol,li,dl,dt,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:#5E4387}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.nw{white-space:nowrap}
+.wrap{position:relative;z-index:1;max-width:1160px;margin:0 auto;padding:0 20px}
+
+/* ---------- Baloncuk ve ışıltı (ana sayfadaki dil) ---------- */
+.deco{position:absolute;top:0;right:0;bottom:0;left:0;overflow:hidden;pointer-events:none;-webkit-animation:fade 1.4s ease-out both;animation:fade 1.4s ease-out both}
+.bub{position:absolute;display:block;border-radius:50%}
+.bl{
+  background-color:#C3A7E0;
+  background-image:
+    radial-gradient(circle at 33% 27%, rgba(255,255,255,.95) 0, rgba(255,255,255,.5) 10%, rgba(255,255,255,0) 26%),
+    radial-gradient(circle at 70% 80%, rgba(255,255,255,.42) 0, rgba(255,255,255,0) 20%),
+    radial-gradient(circle at 45% 40%, #E4D6F3 0, #C6ABE3 45%, #9479C0 100%);
+  box-shadow:0 14px 28px rgba(126,95,168,.18);
+}
+.bg{
+  background-color:#D6D9DF;
+  background-image:
+    radial-gradient(circle at 33% 27%, rgba(255,255,255,1) 0, rgba(255,255,255,.55) 11%, rgba(255,255,255,0) 28%),
+    radial-gradient(circle at 70% 80%, rgba(255,255,255,.5) 0, rgba(255,255,255,0) 20%),
+    radial-gradient(circle at 45% 40%, #F7F8FA 0, #D9DCE2 48%, #A7ACB7 100%);
+  box-shadow:0 12px 26px rgba(58,42,74,.12);
+}
+.bsl{
+  background-color:rgba(255,255,255,.14);
+  background-image:
+    radial-gradient(circle at 32% 26%, rgba(255,255,255,.95) 0, rgba(255,255,255,0) 20%),
+    radial-gradient(closest-side, rgba(255,255,255,0) 62%, rgba(166,139,203,.42) 90%, rgba(255,255,255,.85) 100%);
+}
+.f1{-webkit-animation:floatA 9s ease-in-out infinite alternate;animation:floatA 9s ease-in-out infinite alternate}
+.f2{-webkit-animation:floatB 11s ease-in-out -4s infinite alternate;animation:floatB 11s ease-in-out -4s infinite alternate}
+.f3{-webkit-animation:floatC 13s ease-in-out -7s infinite alternate;animation:floatC 13s ease-in-out -7s infinite alternate}
+.spk{position:absolute;-webkit-animation:tw 4.8s ease-in-out infinite;animation:tw 4.8s ease-in-out infinite}
+.d2{-webkit-animation-delay:-1.6s;animation-delay:-1.6s}
+.d3{-webkit-animation-delay:-3.2s;animation-delay:-3.2s}
+.lil{fill:#A68BCB}
+.sil{fill:#B5B9C3}
+.wave-b{position:absolute;left:0;bottom:-1px;width:100%;height:28px}
+
+/* ---------- Küçük düğme (ana sayfadaki .btn-sm) ---------- */
+.btn-sm{
+  display:-webkit-inline-box;
+  display:-webkit-inline-flex;
+  display:inline-flex;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  min-height:44px;
+  padding:9px 18px 7px;
+  border:2px solid #D3C2E0;
+  border-radius:999px;
+  background:#F5EFFA;
+  color:#3A2A4A;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:16px;
+  line-height:1.2;
+  text-decoration:none;
+  white-space:nowrap;
+  -webkit-transition:border-color .3s ease, background-color .3s ease;
+  transition:border-color .3s ease, background-color .3s ease;
+}
+.btn-sm:hover{border-color:#7E5FA8;background-color:#FFFFFF}
+.btn-sm .arr{display:inline-block;margin-right:8px}
+
+/* ---------- Klavye odağı ---------- */
+a:focus{outline:3px solid #3A2A4A;outline-offset:3px}
+.btn-sm:focus{outline:3px solid transparent;box-shadow:0 0 0 3px #FFFFFF, 0 0 0 6px #3A2A4A}
+a:focus:not(:focus-visible){outline:0}
+.btn-sm:focus:not(:focus-visible){box-shadow:none}
+a:focus-visible{outline:3px solid #3A2A4A;outline-offset:3px}
+.btn-sm:focus-visible{outline:3px solid transparent;box-shadow:0 0 0 3px #FFFFFF, 0 0 0 6px #3A2A4A}
+
+/* =========================================================
+   Üst şerit
+   ========================================================= */
+.top{position:relative;z-index:3;background:#FFFFFF;border-bottom:1px solid #EEE6F5}
+.top-w{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  -webkit-box-pack:justify;
+  -webkit-justify-content:space-between;
+  justify-content:space-between;
+  max-width:1160px;
+  margin:0 auto;
+  padding:8px 20px;
+}
+.top-logo{display:block;padding:2px 0;border-radius:10px}
+.top-logo img{width:76px;height:auto}
+
+/* =========================================================
+   Başlık alanı
+   ========================================================= */
+.pg-hd{
+  position:relative;
+  overflow:hidden;
+  padding:34px 0 64px;
+  text-align:center;
+  background-color:#FAF8FC;
+  background-image:
+    radial-gradient(circle at 86% 14%, rgba(211,194,224,.65) 0, rgba(211,194,224,0) 44%),
+    radial-gradient(circle at 12% 90%, rgba(200,203,210,.45) 0, rgba(200,203,210,0) 40%),
+    radial-gradient(circle at 4% 8%, rgba(126,95,168,.12) 0, rgba(126,95,168,0) 30%),
+    linear-gradient(200deg, #FFFFFF 0%, #F6F2FA 50%, #EEE8F4 100%);
+}
+.pg-in{position:relative;z-index:1;max-width:820px;margin:0 auto;padding:0 20px}
+.pg-s{width:18px;height:18px;margin:0 auto 10px}
+.pg-t{
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:30px;
+  line-height:1.18;
+  color:#3A2A4A;
+  text-wrap:balance;
+}
+.ph1{width:62px;height:62px;right:-20px;top:18px}
+.ph2{width:26px;height:26px;left:12px;top:22px}
+.ph3{width:38px;height:38px;left:-16px;bottom:30px}
+.ph4,.ps2{display:none}
+.ps1{width:14px;height:14px;right:16%;bottom:40px}
+
+/* =========================================================
+   Metin sütunu
+   ========================================================= */
+.doc{background:#FFFFFF;padding:6px 0 64px}
+.col{max-width:780px;margin:0 auto;padding:0 20px}
+.doc p,.doc ul,.doc ol,.doc .kv,.doc .tbw{margin-top:16px}
+.doc .col>:first-child{margin-top:0}
+.doc strong{font-weight:800}
+.doc a{color:#5E4387;text-decoration:underline;word-wrap:break-word;overflow-wrap:break-word}
+.doc a:hover{color:#3A2A4A}
+.doc h2{
+  position:relative;
+  margin:44px 0 0;
+  padding-left:26px;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:24px;
+  line-height:1.25;
+  color:#3A2A4A;
+}
+.doc h2 svg{position:absolute;left:0;top:.36em;width:15px;height:15px}
+.doc h3{margin:28px 0 0;font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;font-weight:800;font-size:20px;line-height:1.3}
+
+/* listeler: küçük lila baloncuk madde imi */
+.doc ul>li,.doc ol>li{position:relative;padding:3px 0 3px 28px}
+.doc ul>li:before{
+  content:"";
+  position:absolute;
+  left:4px;
+  top:.68em;
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background-color:#C6ABE3;
+  background-image:
+    radial-gradient(circle at 33% 28%, rgba(255,255,255,.95) 0, rgba(255,255,255,0) 40%),
+    radial-gradient(circle at 45% 40%, #E4D6F3 0, #C6ABE3 50%, #9479C0 100%);
+}
+.doc ol{counter-reset:n}
+.doc ol>li{padding-left:40px;counter-increment:n}
+.doc ol>li:before{
+  content:counter(n);
+  position:absolute;
+  left:0;
+  top:4px;
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  background:#EDE4F6;
+  color:#5E4387;
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:16px;
+  line-height:29px;
+  text-align:center;
+}
+
+/* etkinlik türleri: kart dili */
+.doc ul.chips{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  margin:14px -4px 0;
+}
+.doc ul.chips>li{
+  margin:4px;
+  padding:7px 16px 5px;
+  border:1px solid #E9E1F1;
+  border-radius:999px;
+  background:#FFFFFF;
+  box-shadow:0 6px 14px rgba(58,42,74,.05);
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:700;
+  font-size:17px;
+  line-height:1.3;
+}
+.doc ul.chips>li:before{display:none}
+
+/* başlıksız iki sütunlu tablo: etiket–değer */
+.kv{
+  padding:4px 20px;
+  border:1px solid #EAE2F2;
+  border-radius:20px;
+  background:#FBF9FD;
+}
+.kv-r{padding:12px 0;border-top:1px solid #EEE6F5}
+.kv-r:first-child{border-top:0}
+.kv-k{display:block;font-weight:800;font-size:16px;line-height:1.4;color:#6A4C94}
+.kv-v{display:block;margin-top:2px;font-size:17px;line-height:1.55;word-wrap:break-word;overflow-wrap:break-word}
+
+/* başlıklı tablo */
+.tb{
+  width:100%;
+  border-collapse:separate;
+  border-spacing:0;
+  border:1px solid #E6DCEF;
+  border-radius:18px;
+  overflow:hidden;
+  font-size:16px;
+  line-height:1.5;
+}
+.tb th,.tb td{padding:12px 14px;text-align:left;vertical-align:top}
+.tb th{
+  background:#F3EDF9;
+  font-weight:800;
+  color:#5E4387;
+}
+.tb td{border-top:1px solid #EEE6F5}
+.tb tbody tr:nth-child(even) td{background:#FCFAFD}
+
+/* son güncelleme */
+.doc p.upd{margin-top:40px;padding-top:16px;border-top:1px solid #EEE6F5;font-weight:700;font-size:16px;color:#6A4C94}
+
+/* ---------- Dar ekran: tablo kartlara döner ---------- */
+@media (max-width:719px){
+  .tb,.tb tbody,.tb tr,.tb td{display:block;width:100%}
+  .tb{border:0;border-radius:0;overflow:visible}
+  .tb thead{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .tb tr{margin-top:12px;padding:4px 18px;border:1px solid #EAE2F2;border-radius:18px;background:#FBF9FD}
+  .tb tr:first-child{margin-top:0}
+  .tb td,.tb tbody tr:nth-child(even) td{padding:10px 0;background:transparent}
+  .tb td:first-child{border-top:0}
+  .tb td:before{content:attr(data-label);display:block;font-weight:800;color:#6A4C94}
+  /* ilk hücre kartın başlığı olur */
+  .tb tbody tr td:first-child{
+    padding:12px 0 10px;
+    border-bottom:1px solid #E6DCEF;
+    font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+    font-weight:800;
+    font-size:18px;
+    line-height:1.3;
+    color:#3A2A4A;
+  }
+  .tb td:first-child:before{display:none}
+  .tb td:nth-child(2){border-top:0}
+}
+
+/* =========================================================
+   Alt bilgi (ana sayfadaki .foot)
+   ========================================================= */
+.foot{
+  padding:20px 0 28px;
+  background:#EEE8F4;
+  border-top:1px solid #E2D8EC;
+  color:#3A2A4A;
+  font-size:15px;
+  text-align:center;
+}
+.foot p{font-weight:700}
+.back{
+  display:inline-block;
+  min-height:44px;
+  margin-top:4px;
+  padding:12px 16px;
+  color:#5E4387;
+  font-weight:800;
+  text-decoration:none;
+}
+.back:hover{text-decoration:underline}
+
+/* ---------- Hareketler ---------- */
+@-webkit-keyframes floatA{from{-webkit-transform:translate(0,0)}to{-webkit-transform:translate(6px,-22px)}}
+@keyframes floatA{from{transform:translate(0,0)}to{transform:translate(6px,-22px)}}
+@-webkit-keyframes floatB{from{-webkit-transform:translate(0,0)}to{-webkit-transform:translate(-10px,-16px)}}
+@keyframes floatB{from{transform:translate(0,0)}to{transform:translate(-10px,-16px)}}
+@-webkit-keyframes floatC{from{-webkit-transform:translate(0,-6px)}to{-webkit-transform:translate(8px,14px)}}
+@keyframes floatC{from{transform:translate(0,-6px)}to{transform:translate(8px,14px)}}
+@-webkit-keyframes tw{0%,100%{opacity:.35;-webkit-transform:scale(.62) rotate(0deg)}50%{opacity:1;-webkit-transform:scale(1) rotate(25deg)}}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.62) rotate(0deg)}50%{opacity:1;transform:scale(1) rotate(25deg)}}
+@-webkit-keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+/* =========================================================
+   ≥560px: etiket–değer yan yana
+   ========================================================= */
+@media (min-width:560px){
+  .kv{padding:6px 24px}
+  .kv-r{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-align:baseline;
+    -webkit-align-items:baseline;
+    align-items:baseline;
+  }
+  .kv-k{-webkit-box-flex:0;-webkit-flex:none;flex:none;width:36%;padding-right:16px}
+  .kv-v{-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0;margin-top:0}
+}
+
+/* =========================================================
+   ≥768px: geniş düzen
+   ========================================================= */
+@media (min-width:768px){
+  .wrap{padding:0 32px}
+  .top-w{padding:10px 32px}
+  .top-logo img{width:88px}
+  .wave-b{height:48px}
+  .pg-hd{padding:52px 0 92px}
+  .pg-t{font-size:42px}
+  .pg-s{width:22px;height:22px;margin-bottom:14px}
+  .ph1{width:120px;height:120px;right:6%;top:18%}
+  .ph2{width:52px;height:52px;left:9%;top:20%}
+  .ph3{width:84px;height:84px;left:3%;top:58%;bottom:auto}
+  .ph4,.ps2{display:block}
+  .ph4{width:32px;height:32px;right:19%;top:70%}
+  .ps1{width:20px;height:20px;right:15%;top:16%;bottom:auto}
+  .ps2{width:16px;height:16px;left:18%;top:72%}
+  .doc{padding:10px 0 88px}
+  .doc h2{margin-top:52px;font-size:28px;padding-left:30px}
+  .doc h2 svg{width:18px;height:18px;top:.32em}
+  .doc h3{font-size:22px}
+
+  .foot{padding:18px 0}
+  .foot .wrap{
+    display:-webkit-box;
+    display:-webkit-flex;
+    display:flex;
+    -webkit-box-pack:justify;
+    -webkit-justify-content:space-between;
+    justify-content:space-between;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+  }
+  .back{margin:0 -16px 0 0}
+}
+@media (min-width:1024px){
+  .pg-t{font-size:48px}
+}
+
+/* ---------- Hareket azaltma tercihi ---------- */
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{
+    -webkit-animation:none !important;
+    animation:none !important;
+    -webkit-transition:none !important;
+    transition:none !important;
+  }
+}
+
+/* ---------- Alt bilgi: yasal bağlantılar + ödeme logoları ---------- */
+.lg{max-width:1160px;margin:0 auto;padding:0 20px}
+.lg ul{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  -webkit-box-pack:center;
+  -webkit-justify-content:center;
+  justify-content:center;
+  margin:0;
+  padding:4px 0 10px;
+  list-style:none;
+  border-bottom:1px solid #E2D8EC;
+}
+.lg li{margin:0;padding:0}
+.lg a{
+  display:inline-block;
+  min-height:44px;
+  padding:12px 12px 10px;
+  color:#5E4387;
+  font-weight:800;
+  font-size:15px;
+  line-height:1.4;
+  text-decoration:none;
+}
+.lg a:hover{text-decoration:underline}
+.lg a[aria-current]{color:#3A2A4A;text-decoration:underline}
+.pay{
+  display:-webkit-box;
+  display:-webkit-flex;
+  display:flex;
+  -webkit-flex-wrap:wrap;
+  flex-wrap:wrap;
+  -webkit-box-pack:center;
+  -webkit-justify-content:center;
+  justify-content:center;
+  -webkit-box-align:center;
+  -webkit-align-items:center;
+  align-items:center;
+  padding:12px 0 6px;
+  border-bottom:1px solid #E2D8EC;
+}
+.pay img{display:block;width:100%;max-width:429px;height:auto;margin:6px 0}
+
+/* ---------- Henüz girilmemiş değer (yalnız önizleme) ---------- */
+.eksik{
+  display:inline-block;
+  padding:0 10px;
+  border:1px dashed #BFA8D8;
+  border-radius:999px;
+  background:#F7F2FB;
+  color:#6A4C94;
+  font-weight:700;
+  font-size:14px;
+  line-height:1.6;
+  white-space:nowrap;
+  vertical-align:1px;
+}
+@media (max-width:599px){
+  /* dar ekranda dört bağlantı tek sütun, eşit aralıklı */
+  .lg ul{
+    -webkit-box-orient:vertical;
+    -webkit-flex-direction:column;
+    flex-direction:column;
+    -webkit-box-align:center;
+    -webkit-align-items:center;
+    align-items:center;
+    padding:8px 0 12px;
+  }
+  .lg a{padding:11px 12px 9px}
+  .pay img{max-width:320px}
+}
+@media (max-width:767px){
+  .pay{padding-bottom:10px;margin-bottom:14px}
+}
+@media (min-width:768px){
+  .lg{padding:0 32px}
+  .lg ul{padding:6px 0 8px}
+}
+</style>
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="i-spk" viewBox="0 0 24 24"><path d="M12 0C12.9 7.6 16.4 11.1 24 12 16.4 12.9 12.9 16.4 12 24 11.1 16.4 7.6 12.9 0 12 7.6 11.1 11.1 7.6 12 0Z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="top-w">
+    <a class="top-logo" href="/"><img src="/mini-event/assets/me-logo.png" width="900" height="617" alt="Mini Event ana sayfa"></a>
+    <a class="btn-sm" href="/"><span class="arr" aria-hidden="true">←</span>Ana sayfa</a>
+  </div>
+</header>
+
+<div class="pg-hd">
+  <div class="deco" aria-hidden="true">
+    <span class="bub bl ph1 f2"></span>
+    <span class="bub bg ph2 f1"></span>
+    <span class="bub bsl ph3 f3"></span>
+    <span class="bub bl ph4 f1"></span>
+    <svg class="spk lil ps1" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    <svg class="spk sil ps2 d2" focusable="false"><use xlink:href="#i-spk"></use></svg>
+  </div>
+  <div class="pg-in">
+    <svg class="pg-s lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>
+    <h1 class="pg-t">Hakkımızda</h1>
+  </div>
+  <svg class="wave-b" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#FFFFFF" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
+</div>
+
+<main class="doc">
+  <div class="col">
+    <p><span class="nw">Mini Event</span>, Ankara İncek’te bahçeli bir etkinlik mekânıdır. Kapalı salonu, bahçesi ve çocuk köşesiyle kiralamalarda yalnız sizin grubunuza özeldir.</p>
+    <h2 id="hangi-etkinlikler"><svg class="lil" aria-hidden="true" focusable="false"><use xlink:href="#i-spk"></use></svg>Hangi etkinlikler?</h2>
+    <ul class="chips"><li>Çocuk doğum günü</li><li>Söz</li><li>Nişan</li><li>Kına</li><li>Baby shower</li><li>Aile davetleri</li><li>Kadın buluşmaları</li><li>Workshop</li></ul>
+    <p>Yalnız mekânı kiralayabilir ya da süsleme, ikram ve garson hizmeti ekleyebilirsiniz. Yılbaşı partisi gibi biletli etkinlikler de düzenliyoruz.</p>
+    <p>Her rezervasyon sizinle görüşülerek netleşir. Tarihi, kişi sayısını ve isteklerinizi WhatsApp’tan yazmanız yeterli: <a class="nw" href="https://wa.me/905302203257?text=Merhaba%2C%20Mini%20Event%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">0530 220 32 57</a>.</p>
+    <dl class="kv">
+      <div class="kv-r"><dt class="kv-k">İşletme sahibi</dt><dd class="kv-v">Gamze Akçadağ</dd></div>
+      <div class="kv-r"><dt class="kv-k">Adres</dt><dd class="kv-v">Kızılcaşar Mah. 2737. Sk. No:19/B, <span class="nw">Gölbaşı / Ankara</span> (İncek)</dd></div>
+      <div class="kv-r"><dt class="kv-k">Çalışma saatleri</dt><dd class="kv-v">Her gün <span class="nw">09:00–22:00</span></dd></div>
+    </dl>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="lg">
+    <nav aria-label="Yasal bilgiler"><ul>
+      <li><a href="/hakkimizda/" aria-current="page">Hakkımızda</a></li>
+      <li><a href="/gizlilik/">Gizlilik ve Kişisel Veriler</a></li>
+      <li><a href="/mesafeli-satis-sozlesmesi/">Mesafeli Satış Sözleşmesi</a></li>
+      <li><a href="/teslimat-iade/">Teslimat ve İade Şartları</a></li>
+    </ul></nav>
+    <div class="pay">
+      <img src="/odeme-logolari/iyzico-ile-ode.svg" alt="iyzico ile Öde · Mastercard · Visa · American Express · Troy" width="429" height="32" loading="lazy" decoding="async">
+    </div>
+  </div>
+  <div class="wrap">
+    <p>Mini Event · İncek, Ankara</p>
+    <a class="back" href="https://minibeauty.com.tr/">← Giriş</a>
+  </div>
+</footer>
+
+</body>
+</html>
