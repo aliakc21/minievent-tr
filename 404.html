@@ -2,7 +2,37 @@
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex"><title>Mini Beauty · Mini Event</title>
 <link rel="canonical" href="https://minibeauty.com.tr/">
-<meta http-equiv="refresh" content="0; url=https://minibeauty.com.tr/">
-<script>location.replace('https://minibeauty.com.tr' + location.pathname + location.search + location.hash);</script>
+<script>
+/* Bilinmeyen adres. Yılbaşı kayıt adresinin başka yazımları (Yilbasi, YILBASI, yılbaşı, küçük yazım hataları)
+   kayıt sayfasına gider; diğer her adres minibeauty.com.tr'de aynı yola gider. */
+(function () {
+  var KAYIT = 'https://minievent.com.tr/yilbasi/';
+  var yol = location.pathname, s = yol;
+  try { s = decodeURIComponent(yol); } catch (e) {}
+  s = s.split('/').filter(function (x) { return x; })[0] || '';
+  s = s.replace(/[\u0130I\u0131]/g, 'i').toLowerCase();
+  if (s.normalize) { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+  s = s.replace(/\u015f/g, 's').replace(/\u011f/g, 'g').replace(/\u00fc/g, 'u').replace(/\u00f6/g, 'o').replace(/\u00e7/g, 'c');
+  s = s.replace(/[^a-z0-9]/g, '');
+  function fark(a, b) {
+    var i, j, o = [], y;
+    for (j = 0; j <= b.length; j++) { o[j] = j; }
+    for (i = 1; i <= a.length; i++) {
+      y = [i];
+      for (j = 1; j <= b.length; j++) {
+        y[j] = Math.min(o[j] + 1, y[j - 1] + 1, o[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+      }
+      o = y;
+    }
+    return o[b.length];
+  }
+  if (s.indexOf('yilbas') === 0 || (s.length >= 5 && s.length <= 9 && fark(s, 'yilbasi') <= 2)) {
+    location.replace(KAYIT);
+  } else {
+    location.replace('https://minibeauty.com.tr' + yol + location.search + location.hash);
+  }
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://minibeauty.com.tr/"></noscript>
 <style>body{background:#FAF8FC;color:#3A2A4A;font-family:Arial,sans-serif;text-align:center;padding-top:40vh;margin:0}a{color:#7E5FA8}</style>
 </head><body><a href="https://minibeauty.com.tr/">minibeauty.com.tr</a></body></html>
