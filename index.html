@@ -851,12 +851,8 @@ a.ci-v:hover{color:#3A2A4A}
   }
 }
 
-/* =========================================================
-   minievent.tr ekleri (build.py ekler — elle düzenleme yok)
-   Sayfanın kendi kuralıyla yazıldı: değişken yok, gap yok.
-   ========================================================= */
-
 /* ---------- 4b. Biletli etkinlikler ---------- */
+/* build.py üretir — elle düzenleme yok. Sayfanın kendi kuralıyla yazıldı: değişken yok, gap yok. */
 .sec-bt{
   background-color:#F5F0FA;
   background-image:
@@ -948,32 +944,6 @@ a.ci-v:hover{color:#3A2A4A}
 .bt-n svg{display:inline-block;width:20px;height:20px;margin:0 8px 0 0;vertical-align:-2px;fill:#C6ABE3}
 .sec-bt .extra{margin-top:24px}
 .sec-bt .xt a{color:#5E4387;white-space:nowrap}
-
-/* ---------- İletişim: firma bilgileri ---------- */
-.fb{
-  position:relative;
-  max-width:980px;
-  margin:18px auto 0;
-  padding:18px 20px 8px;
-  background:#FFFFFF;
-  background:rgba(255,255,255,.78);
-  border:1px solid #E6DCEF;
-  border-radius:24px;
-}
-.fb-h{
-  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
-  font-weight:800;
-  font-size:18px;
-  line-height:1.3;
-  color:#3A2A4A;
-}
-.fb-h svg{display:inline-block;width:13px;height:13px;margin:0 9px 0 0;vertical-align:0}
-.fb-l{margin:6px 0 0;padding:0}
-.fb-i{padding:10px 0;border-top:1px solid #EEE6F5}
-.fb-k{display:block;margin:0;font-weight:800;font-size:14px;line-height:1.3;letter-spacing:.04em;color:#6A4C94}
-.fb-v{display:block;margin:2px 0 0;font-weight:700;font-size:15px;line-height:1.5;color:#3A2A4A;word-wrap:break-word;overflow-wrap:break-word}
-.fb-v a{color:#5E4387}
-.fb-p{display:block}
 /* bilet satırı: parçalar dar ekranda alt alta, geniş ekranda (1200+) yan yana */
 .bt-p{display:block}
 .bt-s{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -1040,7 +1010,52 @@ a.ci-v:hover{color:#3A2A4A}
   .bt-b{-webkit-box-flex:1;-webkit-flex:1 1 auto;flex:1 1 auto;min-width:0;padding:22px 36px 28px}
   .bt-l li{width:100%}
   .sec-bt .extra{margin-top:30px}
+}
+@media (max-width:399px){
+  /* dar ekranda ışıltılar başlıkla aynı satırda kalsın */
+  .sec-bt .st{font-size:28px}
+  .sec-bt .st-s{width:14px;height:14px;margin:0 8px}
+}
+@media (max-width:359px){
+  .sec-bt .st-s{display:none}
+}
+/* 600–767: tarih kutusu kendi satırında kalsın, "Kayıt ol" düğmesi altına insin */
+@media (min-width:600px) and (max-width:767px){
+  .bt-d{display:table;margin-left:auto;margin-right:auto}
+}
+/* ---------- 4b. son ---------- */
 
+/* =========================================================
+   minievent.tr ekleri (build.py ekler — elle düzenleme yok)
+   ========================================================= */
+
+/* ---------- İletişim: firma bilgileri ---------- */
+.fb{
+  position:relative;
+  max-width:980px;
+  margin:18px auto 0;
+  padding:18px 20px 8px;
+  background:#FFFFFF;
+  background:rgba(255,255,255,.78);
+  border:1px solid #E6DCEF;
+  border-radius:24px;
+}
+.fb-h{
+  font-family:'Baloo 2','Nunito','Segoe UI',Arial,sans-serif;
+  font-weight:800;
+  font-size:18px;
+  line-height:1.3;
+  color:#3A2A4A;
+}
+.fb-h svg{display:inline-block;width:13px;height:13px;margin:0 9px 0 0;vertical-align:0}
+.fb-l{margin:6px 0 0;padding:0}
+.fb-i{padding:10px 0;border-top:1px solid #EEE6F5}
+.fb-k{display:block;margin:0;font-weight:800;font-size:14px;line-height:1.3;letter-spacing:.04em;color:#6A4C94}
+.fb-v{display:block;margin:2px 0 0;font-weight:700;font-size:15px;line-height:1.5;color:#3A2A4A;word-wrap:break-word;overflow-wrap:break-word}
+.fb-v a{color:#5E4387}
+.fb-p{display:block}
+
+@media (min-width:768px){
   .fb{margin-top:22px;padding:22px 36px 12px}
   .fb-l{
     display:-webkit-box;
@@ -1058,14 +1073,6 @@ a.ci-v:hover{color:#3A2A4A}
   .fb-i,.fb-i.fb-y2{width:33.333%}
   .fb-i.fb-w{width:100%}
   .fb-i.fb-u3{width:66.667%}
-}
-@media (max-width:399px){
-  /* dar ekranda ışıltılar başlıkla aynı satırda kalsın */
-  .sec-bt .st{font-size:28px}
-  .sec-bt .st-s{width:14px;height:14px;margin:0 8px}
-}
-@media (max-width:359px){
-  .sec-bt .st-s{display:none}
 }
 
 /* ---------- Alt bilgi: yasal bağlantılar + ödeme logoları ---------- */
@@ -1285,7 +1292,7 @@ a.ci-v:hover{color:#3A2A4A}
     </div>
   </section>
 
-  <!-- ================= 4b. BİLETLİ ETKİNLİKLER (minievent.tr eki) ================= -->
+  <!-- ================= 4b. BİLETLİ ETKİNLİKLER ================= -->
   <section class="sec sec-bt" id="biletli" aria-labelledby="h-bt">
     <svg class="wv" viewBox="0 0 1440 48" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#F5F0FA" d="M0 48V24C180 6 360 2 540 12s360 32 540 28 270-22 360-26V48Z"/></svg>
     <div class="deco" aria-hidden="true">

@@ -3,17 +3,26 @@
 <meta name="robots" content="noindex"><title>Mini Beauty · Mini Event</title>
 <link rel="canonical" href="https://minibeauty.com.tr/">
 <script>
-/* Bilinmeyen adres. Yılbaşı kayıt adresinin başka yazımları (Yilbasi, YILBASI, yılbaşı, küçük yazım hataları)
-   kayıt sayfasına gider; diğer her adres minibeauty.com.tr'de aynı yola gider. */
+/* Bilinmeyen adres. Elle yazılan adresteki farklı yazımlar (büyük harf, Türkçe harf, boşluk/tire, küçük yazım hatası)
+   doğru sayfaya gider: yılbaşı kaydı → kayıt sayfası; bilinen sayfa adı → o sayfa; diğer her adres minibeauty.com.tr'de aynı yola. */
 (function () {
-  var KAYIT = 'https://minievent.com.tr/yilbasi/';
+  var KAYIT = 'https://minievent.com.tr/yilbasi/', FORM = 'https://forms.gle/7CCYmHceWdvUVzkN9';
+  var SAYFA = {
+    minievent: 'https://minibeauty.com.tr/mini-event/',
+    minibeauty: 'https://minibeauty.com.tr/mini-beauty/',
+    hakkimizda: 'https://minievent.tr/hakkimizda/',
+    gizlilik: 'https://minievent.tr/gizlilik/',
+    mesafelisatissozlesmesi: 'https://minievent.tr/mesafeli-satis-sozlesmesi/',
+    teslimatiade: 'https://minievent.tr/teslimat-iade/'
+  };
   var yol = location.pathname, s = yol;
   try { s = decodeURIComponent(yol); } catch (e) {}
-  s = s.split('/').filter(function (x) { return x; })[0] || '';
+  if (s.normalize) { s = s.normalize('NFKC'); }
   s = s.replace(/[\u0130I\u0131]/g, 'i').toLowerCase();
   if (s.normalize) { s = s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
   s = s.replace(/\u015f/g, 's').replace(/\u011f/g, 'g').replace(/\u00fc/g, 'u').replace(/\u00f6/g, 'o').replace(/\u00e7/g, 'c');
-  s = s.replace(/[^a-z0-9]/g, '');
+  s = s.replace(/\.(html?|php)$/, '').replace(/\/index$/, '/').replace(/[^a-z0-9]/g, '');
+  var t = s.replace(/20\d\d/g, '').replace(/minievent|partisi|parti|kayit|kaydi|cocuk|etkinlik/g, '');
   function fark(a, b) {
     var i, j, o = [], y;
     for (j = 0; j <= b.length; j++) { o[j] = j; }
@@ -26,13 +35,19 @@
     }
     return o[b.length];
   }
-  if (s.indexOf('yilbas') === 0 || (s.length >= 5 && s.length <= 9 && fark(s, 'yilbasi') <= 2)) {
-    location.replace(KAYIT);
-  } else {
-    location.replace('https://minibeauty.com.tr' + yol + location.search + location.hash);
+  /* hedef, şu an açık olan adresin kendisiyse (o sayfa kaldırılmışsa) gitme: sonsuz döngü olmasın */
+  function git(h) {
+    var a = document.createElement('a'); a.href = h;
+    if (a.host === location.host && a.pathname.replace(/\/+$/, '') === yol.replace(/\/+$/, '')) { return false; }
+    location.replace(h); return true;
   }
+  if (s.indexOf('yilbas') >= 0 || s.indexOf('yeniyil') >= 0 || (t.length >= 5 && t.length <= 9 && t !== 'golbasi' && fark(t, 'yilbasi') <= 2)) {
+    if (!git(KAYIT)) { location.replace(FORM); }
+    return;
+  }
+  if (SAYFA.hasOwnProperty(s) && git(SAYFA[s] + location.search + location.hash)) { return; }
+  location.replace('https://minibeauty.com.tr' + yol + location.search + location.hash);
 })();
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=https://minibeauty.com.tr/"></noscript>
-<style>body{background:#FAF8FC;color:#3A2A4A;font-family:Arial,sans-serif;text-align:center;padding-top:40vh;margin:0}a{color:#7E5FA8}</style>
-</head><body><a href="https://minibeauty.com.tr/">minibeauty.com.tr</a></body></html>
+<style>body{background:#FAF8FC;color:#3A2A4A;font-family:Arial,sans-serif;text-align:center;padding-top:40vh;margin:0}a{color:#7E5FA8}p{margin:10px 0}</style>
+</head><body><p><a href="https://forms.gle/7CCYmHceWdvUVzkN9">Yılbaşı Partisi Kayıt Formu</a></p><p><a href="https://minibeauty.com.tr/">minibeauty.com.tr</a></p></body></html>
