@@ -211,7 +211,7 @@ a:focus-visible{outline:3px solid #3A2A4A;outline-offset:3px}
 .hero{
   position:relative;
   overflow:hidden;
-  padding:36px 0 76px;
+  padding:60px 0 76px;
   text-align:center;
   color:#3A2A4A;
   background-color:#FAF8FC;
@@ -221,6 +221,21 @@ a:focus-visible{outline:3px solid #3A2A4A;outline-offset:3px}
     radial-gradient(circle at 4% 8%, rgba(126,95,168,.12) 0, rgba(126,95,168,0) 30%),
     linear-gradient(200deg, #FFFFFF 0%, #F6F2FA 50%, #EEE8F4 100%);
 }
+.back{
+  position:absolute;
+  z-index:2;
+  left:8px;
+  top:8px;
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 10px;
+  color:#533A77;
+  font-size:16px;
+  font-weight:800;
+  text-decoration:none;
+}
+.back:hover{text-decoration:underline;text-underline-offset:3px}
 .hero-c{
   -webkit-animation:rise 1s cubic-bezier(.2,.7,.2,1) both;
   animation:rise 1s cubic-bezier(.2,.7,.2,1) both;
@@ -271,7 +286,7 @@ a:focus-visible{outline:3px solid #3A2A4A;outline-offset:3px}
 
 /* hero baloncukları — mobil yerleşim */
 .hb1{width:70px;height:70px;right:-18px;top:22px}
-.hb2{width:32px;height:32px;left:14px;top:34px}
+.hb2{width:32px;height:32px;left:14px;top:86px}
 .hb3{width:40px;height:40px;left:-24px;top:40%}
 .hb4{width:22px;height:22px;right:14px;top:46%}
 .hb5,.hb6,.hb7,.hs3,.hs4{display:none}
@@ -602,16 +617,6 @@ a.ci-v:hover{color:#3A2A4A}
   text-align:center;
 }
 .foot p{font-weight:700}
-.back{
-  display:inline-block;
-  min-height:44px;
-  margin-top:4px;
-  padding:12px 16px;
-  color:#5E4387;
-  font-weight:800;
-  text-decoration:none;
-}
-.back:hover{text-decoration:underline}
 
 /* ---------- Mobil WhatsApp düğmesi ---------- */
 .fab{display:none}
@@ -764,22 +769,11 @@ a.ci-v:hover{color:#3A2A4A}
   .ci .ic{width:52px;height:52px;padding:14px;margin-right:18px}
 
   .foot{padding:18px 0}
-  .foot .wrap{
-    display:-webkit-box;
-    display:-webkit-flex;
-    display:flex;
-    -webkit-box-pack:justify;
-    -webkit-justify-content:space-between;
-    justify-content:space-between;
-    -webkit-box-align:center;
-    -webkit-align-items:center;
-    align-items:center;
-  }
-  .back{margin:0 -16px 0 0}
+  .back{left:26px;top:18px}
 
   /* hero baloncukları — geniş yerleşim */
   .hb1{width:130px;height:130px;right:5%;top:9%}
-  .hb2{width:60px;height:60px;left:8%;top:13%}
+  .hb2{width:60px;height:60px;left:8%;top:max(96px,13%)}
   .hb3{width:96px;height:96px;left:3%;top:56%}
   .hb4{width:38px;height:38px;right:18%;top:86%}
   .hb7{display:block;width:220px;height:220px;right:-70px;bottom:-90px;top:auto;opacity:.8}
@@ -1169,6 +1163,7 @@ a.ci-v:hover{color:#3A2A4A}
 
 <!-- ================= 1. HERO ================= -->
 <header class="hero">
+  <a class="back" href="https://minibeauty.com.tr/">← Giriş</a>
   <div class="deco" aria-hidden="true">
     <span class="bub bl hb1 f2"></span>
     <span class="bub bg hb2 f1"></span>
@@ -1369,7 +1364,7 @@ a.ci-v:hover{color:#3A2A4A}
             <div class="ci-b">
               <span class="ci-l">Adres</span>
               <span class="ci-v">Kızılcaşar Mah. 2737. Sk. No:19/B, <span class="nw">Gölbaşı / Ankara</span> (İncek)</span>
-              <a class="btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=K%C4%B1z%C4%B1lca%C5%9Far%20Mah.%202737.%20Sk.%20No%3A19%20G%C3%B6lba%C5%9F%C4%B1%20Ankara" target="_blank" rel="noopener">Yol tarifi<span class="arr" aria-hidden="true">→</span></a>
+              <a class="btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=K%C4%B1z%C4%B1lca%C5%9Far%20Mah.%202737.%20Sk.%20No%3A19%2FB%20G%C3%B6lba%C5%9F%C4%B1%20Ankara" target="_blank" rel="noopener">Yol tarifi<span class="arr" aria-hidden="true">→</span></a>
             </div>
           </li>
           <li class="ci">
@@ -1419,7 +1414,6 @@ a.ci-v:hover{color:#3A2A4A}
   </div>
   <div class="wrap">
     <p>Mini Event · İncek, Ankara</p>
-    <a class="back" href="https://minibeauty.com.tr/">← Giriş</a>
   </div>
 </footer>
 
